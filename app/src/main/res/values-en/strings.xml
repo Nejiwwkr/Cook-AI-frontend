@@ -1,0 +1,333 @@
+<resources>
+    <string name="app_name">CookAI</string>
+    <string name="default_assist_name">CookAI</string>
+    <string name="settings">Settings</string>
+    <string name="user_name">Your Name</string>
+    <string name="user_name_hint">Enter your nickname</string>
+    <string name="save_setting">Save Settings</string>
+    <string name="main_input_hint">Enter a message…</string>
+    <string name="main_send">Send</string>
+    <string name="language">Language</string>
+    <string name="default_user_name">You</string>
+    <string name="main_sending">Sending</string>
+    <string name="api_key_required">API Key Required</string>
+    <string name="api_key">API Key</string>
+    <string name="api_key_hint">Input your DeepSeek API Key</string>
+    <string name="enable_stream">Enable streaming output</string>
+    <string name="stream_delay">Streaming output animation delay</string>
+    <string name="stream_delay_hint">Streaming output has low latency; animation delay can make reading more comfortable.</string>
+    <plurals name="select_delete">
+        <item quantity="one">Selected: %d item</item>
+        <item quantity="other">Selected: %d items</item>
+    </plurals>
+    <plurals name="dialog_count">
+        <item quantity="one">%d message</item>
+        <item quantity="other">%d messages</item>
+    </plurals>
+    <string name="input_title">Enter conversation title</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="history">History</string>
+    <string name="save_dialog">Save conversation</string>
+    <string name="new_dialog">New conversation</string>
+    <string name="more_settings">More settings</string>
+    <string name="clear_dialog">Clear current conversation</string>
+    <string name="copy">Copy</string>
+    <string name="edit">Edit</string>
+    <string name="save_success">Conversation saved</string>
+    <string name="save_fail">Save failed: %s</string>
+    <string name="save">Save</string>
+    <string name="save_and_new">Save &amp; New</string>
+    <string name="non_save_and_new">New without saving</string>
+    <string name="new_success">New conversation created</string>
+    <string name="save_and_new_success">Saved and new conversation created</string>
+    <string name="unsaved_check">Current conversation is not saved. Save first?</string>
+    <string name="unnamed_dialog">Unnamed conversation</string>
+    <string name="select_to_delete_first">Please select conversation(s) to delete first</string>
+    <string name="delete_dialog">Delete conversation</string>
+    <string name="delete_success">Selected conversation(s) deleted</string>
+    <string name="select_delete_check">Delete %d selected conversation(s)?</string>
+    <string name="non_save">Don\'t Save</string>
+    <string name="load_fail">Failed to load %s</string>
+    <string name="disable_alert">Disable Check Warning</string>
+
+    <string name="tool_unknown_call">Unknown tool call: %s</string>
+    <string name="tool_error_call">Error executing tool: %s</string>
+    <string name="tool_success_current_time">The current time is: %s</string>
+    <string name="tool_success_toast_showed">Toast displayed: %s</string>
+    <string name="tool_success_alertdialog_selected">User selected: %s</string>
+    <string name="tool_success_random">Generated random number: %s</string>
+    <string name="tool_success_battery">Current phone battery: %s</string>
+    <string name="tool_success_brightness">App brightness adjusted to: %.2f</string>
+    <string name="tool_error_brightness">Unable to get window parameters</string>
+    <string name="tool_error_empty_search">No relevant results found. Please try another keyword.</string>
+    <string name="tool_success_search">Found %1$d search results:\n\n%2$s  </string>
+    <string name="tool_success_search_internal">Title: %1$s Link: %2$s Description: %3$s  </string>
+    <string name="tool_desc_for_user_time">Get the current date and time</string>
+    <string name="tool_desc_for_user_toast">Display a toast message on screen</string>
+    <string name="tool_desc_for_user_alert">Display an alert dialog with options on screen</string>
+    <string name="tool_desc_for_user_random">Generate a random number</string>
+    <string name="tool_result">Tool Call Result</string>
+
+    <string name="tool_desc_time">Get current date and time</string>
+
+    <string name="tool_desc_toast">Display a toast message on screen</string>
+    <string name="tool_param_toast">The message to display</string>
+    <string name="tool_param_length_toast">Display Duration</string>
+
+    <string name="tool_desc_alert">Display an alert dialog with options on screen</string>
+    <string name="tool_param_title_alert">Alert dialog title</string>
+    <string name="tool_param_message_alert">Alert dialog message</string>
+    <string name="tool_param_positive_alert">Positive/confirm button text</string>
+    <string name="tool_param_negative_alert">Negative/cancel button text</string>
+    <string name="tool_param_neutral_alert">Neutral button text</string>
+
+    <string name="tool_desc_random">Generate a random number</string>
+    <string name="tool_param_min_random">Minimum value of the random number</string>
+    <string name="tool_param_max_random">Maximum value of the random number</string>
+    <string name="tool_param_count_random">Number of random values, default is 1</string>
+    <string name="tool_param_kind_random">Type of random values, default is double</string>
+
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_night">Dark Mode</string>
+    <string name="theme_default">Follow System</string>
+
+    <string name="modify_content">Modify Content</string>
+    <string name="modify_success">Modification Successful</string>
+    <string name="undo_success">Undo Successful</string>
+    <string name="modify_info">Changed "%1$s" to "%2$s"</string>
+    <string name="undo_info">Undid "%s"</string>
+    <string name="delete_info">Deleted "%s"</string>
+    <string name="input_modify_hint">Enter modified content</string>
+
+    <string name="tool_desc_for_user_search_ingredients">Search for ingredients by name, category, flavor, texture, etc. (Please use English keywords for search)</string>
+    <string name="tool_desc_search_ingredients">Search the ingredient database with various filters (Please use English keywords for search)</string>
+    <string name="tool_param_name_ingredients">Ingredient Name (fuzzy match, please use English)</string>
+    <string name="tool_param_category_ingredients">Ingredient Category (e.g., vegetable, meat, fruit, please use English)</string>
+    <string name="tool_param_flavor_ingredients">Flavor Profile (e.g., sweet, salty, sour, please use English)</string>
+    <string name="tool_param_texture_ingredients">Texture (e.g., crispy, soft, tender, please use English)</string>
+    <string name="tool_param_seasonality_ingredients">Seasonality (e.g., spring, summer, please use English)</string>
+    <string name="tool_param_tags_ingredients">Tags (separate multiple tags with commas, please use English)</string>
+    <string name="tool_param_limit_ingredients">Limit on number of results returned</string>
+
+    <string name="tool_desc_for_user_search_recipes">Search for recipes by title, cuisine, difficulty, time, etc. (Please use English keywords for search)</string>
+    <string name="tool_desc_search_recipes">Search the recipe database with various filters (Please use English keywords for search)</string>
+    <string name="tool_param_title_recipes">Recipe Title (fuzzy match, please use English)</string>
+    <string name="tool_param_cuisine_recipes">Cuisine Type (e.g., Chinese, Western, Japanese, please use English)</string>
+    <string name="tool_param_difficulty_recipes">Cooking Difficulty (e.g., easy, medium, hard, please use English)</string>
+    <string name="tool_param_max_time_recipes">Maximum Cooking Time (minutes)</string>
+    <string name="tool_param_limit_recipes">Limit on number of results returned</string>
+
+    <string name="tool_desc_for_user_recipe_by_ingredient">Find recipes related to a specific ingredient name (Please use English ingredient name)</string>
+    <string name="tool_desc_recipe_by_ingredient">Find recipes using a specific ingredient (Please use English ingredient name)</string>
+    <string name="tool_param_ingredient_name">Ingredient Name (please use English)</string>
+    <string name="tool_param_available_ingredients_fuzzy_item">Available Ingredient Items (please use English)</string>
+
+    <string name="tool_desc_for_user_fuzzy_search">Fuzzy search for recipes using natural language description (Please describe in English)</string>
+    <string name="tool_desc_fuzzy_search">Search recipes using natural language description, supports ingredient and cuisine preferences (Please describe in English)</string>
+    <string name="tool_param_description_fuzzy">Natural Language Description (e.g., "I want spicy chicken", please use English)</string>
+    <string name="tool_param_available_ingredients">List of Available Ingredients (please use English)</string>
+    <string name="tool_param_cuisine_preference">Cuisine Preference (please use English)</string>
+    <string name="tool_param_max_cooking_time">Maximum Cooking Time (minutes)</string>
+
+    <string name="tool_desc_for_user_smart_recommendation">Smart recipe recommendation based on available ingredients (Please use English ingredient names)</string>
+    <string name="tool_desc_smart_recommendation">Intelligently recommend suitable recipes based on available ingredients (Please use English ingredient names)</string>
+    <string name="tool_param_available_ingredients_smart">List of Available Ingredients (please use English)</string>
+    <string name="tool_param_max_cooking_time_smart">Maximum Cooking Time limit</string>
+    <string name="tool_param_cuisine_preference_smart">Cuisine Preference (please use English)</string>
+
+    <string name="tool_desc_for_user_recipe_detail">View detailed information for a recipe</string>
+    <string name="tool_desc_recipe_detail">Get complete details for a specified recipe</string>
+    <string name="tool_param_recipe_id">Recipe ID</string>
+
+    <string name="tool_desc_for_user_gfp">Output recipe and display preparation page</string>
+    <string name="tool_desc_gfp">Display preparation page entry, allowing users to view the recipe to be made. Should be called whenever generating a recipe.</string>
+    <string name="tool_param_tittle_gfp">Recipe name</string>
+    <string name="tool_param_prep_time_gfp">Estimated preparation time</string>
+    <string name="tool_param_cook_time_gfp">Estimated cooking time</string>
+    <string name="tool_param_complexity_gfp">Recipe complexity/difficulty level, 0/1/2/3</string>
+    <string name="tool_param_ingredients_gfp">List of required ingredients</string>
+    <string name="tool_param_ingredients_item_gfp">Specific ingredient name</string>
+    <string name="tool_param_steps_gfp">List of cooking steps</string>
+    <string name="tool_param_steps_item_gfp">Specific step, as detailed as possible, no word or layout restrictions</string>
+
+    <string name="tool_desc_for_user_ingredient_detail">View detailed information for an ingredient</string>
+    <string name="tool_desc_ingredient_detail">Get complete details for a specified ingredient</string>
+    <string name="tool_param_ingredient_id">Ingredient ID</string>
+
+    <string name="tool_desc_for_user_weight">Get your weight via OPPO Health</string>
+    <string name="tool_desc_weight">Get user\'s weight via OPPO Health</string>
+    <string name="tool_desc_for_user_strength">Get your strength training data via OPPO Health</string>
+    <string name="tool_desc_strength">Get user\'s strength training data via OPPO Health</string>
+    <string name="tool_desc_for_user_sports">Get your sports activity summary data via OPPO Health</string>
+    <string name="tool_desc_sports">## Get user\'s sports activity summary data via OPPO Health
+### Sports Categories
+
+| Sport Name | SportMode | Sport Name | SportMode | Sport Name | SportMode |
+|------------------|---------------------|------------------|---------------------|------------------|---------------------|
+| Outdoor Walking | 1 | Outdoor Fat-Burning Run | 17 | Running Course (Indoor) | 43 |
+| Outdoor Running | 2 | Indoor Fat-Burning Run | 18 | Running Course (Outdoor) | 44 |
+| Outdoor Cycling | 3 | Indoor Walking | 19 | Fitness Test | 127 |
+| Pool Swimming | 7 | Treadmill | 21 | Parkour | 505 |
+| Indoor Run | 10 | Marathon | 22 | Hiking | 506 |
+| Outdoor Functional Run | 13 | Mountaineering | 36 | Dog Walking | 905 |
+| Indoor Functional Run | 14 | Trail Running | 37 | Custom Outdoor Sport | 1001 |
+| Outdoor 5K Easy Run | 15 | Auto-Detected Running | 40 | Custom Indoor Sport | 1002 |
+| Indoor 5K Easy Run | 16 | Auto-Detected Walking | 41 | Custom Water Sport | 1003 |
+
+**Return Data Fields**:
+Start Time (seconds), End Time (seconds), Sport Type, Average Heart Rate (count/min), Average Pace (s/km), Best Pace (s/km), Average Cadence (step/min), Best Cadence (step/min), Total Calories Burned (kcal), Total Distance (meters), Total Steps, Total Duration (seconds), Device Type (Watch/Band/WATCH2/BAND2/WATCH3/WATCH3PRO/BANDHSB/other models)
+
+---
+
+### Fitness Categories
+Definition: Activities other than sports categories
+
+**Return Data Fields**:
+Start Time (seconds), End Time (seconds), Activity Type, Average Heart Rate (count/min), Course Name, Course Completion Count, Training Calories Burned (kcal), Training Duration (seconds), Device Type (Watch/Band/WATCH2/BAND2/WATCH3/WATCH3PRO/BANDHSB/other models)
+</string>
+    <string name="tool_param_days">Get data from how many days ago until today,</string>
+
+    <string name="backend_ip">Backend Address</string>
+    <string name="input_backend_ip">Enter Backend Address</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_recipe">Recipes</string>
+    <string name="nav_community">Community</string>
+    <string name="nav_about">Profile</string>
+    <string name="home_search_hint">Search recipes, ingredients, people, and posts</string>
+    <string name="daily_recommendation">Today\'s Recommendations</string>
+    <string name="take_photo_for_recipe">Snap to Cook</string>
+    <string name="my_health_info">My Health</string>
+    <string name="health_degree">My Health: %d</string>
+    <string name="cooking_degree">Overall Rating: %d</string>
+    <string name="cooking_process">Cooking Progress: %1$d/%2$d</string>
+    <string name="goto_chat">Chat with CookAI</string>
+    <string name="display_name">Nickname</string>
+    <string name="display_id">ID: %s</string>
+    <string name="bio_description">This user hasn\'t written anything yet~</string>
+    <string name="following">Following</string>
+    <string name="fans">Followers</string>
+    <string name="likes">Likes</string>
+    <string name="my_collect">My Favorites</string>
+
+    <string name="login_title">Welcome Back</string>
+    <string name="login_proceed">Log in to continue</string>
+    <string name="login_fail">Login failed: %s</string>
+    <string name="login_success">Login successful</string>
+    <string name="login_auto_fail">Auto-login failed, please log in manually</string>
+    <string name="register_title">Welcome to CookAI</string>
+    <string name="register_proceed">Register to continue</string>
+    <string name="register_fail">Registration failed: %s</string>
+    <string name="register_success">Registration successful</string>
+
+    <string name="empty_account_warn">Please enter an account</string>
+    <string name="empty_password_warn">Please enter a password</string>
+    <string name="invalid_length_account_warn">Account name cannot exceed 20 characters</string>
+    <string name="invalid_length_password_warn">Password must be between 6 and 20 characters</string>
+    <string name="back_to_last_activity">Go back</string>
+    <string name="self_proile">Profile</string>
+    <string name="avatar">Avatar</string>
+    <string name="nickname">Nickname</string>
+    <string name="input_new_nickname">Enter new nickname</string>
+    <string name="bio">Bio</string>
+    <string name="input_new_bio">Enter new bio</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="modify_phone_number">Change your phone number</string>
+    <string name="email">Email</string>
+    <string name="modify_email">Change your email</string>
+    <string name="logout">Log out</string>
+    <string name="save_personal_info">Save information</string>
+    <string name="click_and_modify_avatar">Tap to change avatar</string>
+    <string name="ingredients_list">Ingredients</string>
+    <string name="cooking_steps">Cooking Steps</string>
+    <string name="start_cooking">Start Cooking</string>
+    <string name="preparation_time">Prep Time</string>
+    <string name="cooking_time">Cook Time</string>
+    <string name="skill_level">Difficulty</string>
+    <string name="preparation_image_view">The photo you took via \"Snap to Cook\"</string>
+    <string name="next_step">Next</string>
+    <string name="prev_step">Previous</string>
+
+    <string name="prompt_for_image_extraction">What does the image depict?</string>
+    <string name="prompt_for_go_for_preparation">Please generate a recipe for me now and use go_for_preparation to show the preparation screen. No need to discuss, do not ask again. If I have additional requests, I will discuss them with you. For now, no further requests.</string>
+
+    <string name="camera_required">Camera permission is required to use this feature</string>
+    <string name="camera_init_fail">Camera initialization failed: %s</string>
+    <string name="camera_capturing">Taking photo…</string>
+    <string name="camera_fail">Failed to take photo: %s</string>
+    <string name="camera_analyzing">Photo saved, analyzing…</string>
+    <string name="camera_analyzing_fail">Analysis failed: %s</string>
+    <string name="login">Log In</string>
+    <string name="register">Register</string>
+    <string name="account">Account (Nickname/Email/Phone Number)</string>
+    <string name="password">Password</string>
+    <string name="password_input_check">Please re-enter your password</string>
+    <string name="inconsistent_password_warn">Passwords do not match. Please try again.</string>
+
+    <string name="go_for_preparation">Tap to start preparation</string>
+
+    <string name="accessibility_spoken_by">%1$s said: %2$s</string>
+    <string name="accessibility_photo_interpreter">This image depicts: %s</string>
+    <string name="accessibility_stream_enabled">Switch to control streaming output, currently on</string>
+    <string name="accessibility_stream_disabled">Switch to control streaming output, currently off</string>
+    <string name="accessibility_recheck_enabled">Switch to control recheck warnings, currently disabled</string>
+    <string name="accessibility_recheck_disabled">Switch to control recheck warnings, currently enabled</string>
+    <string name="accessibility_unfold_tool">Tool execution completed, double tap to expand</string>
+    <string name="accessibility_fold_tool">Tool execution completed, %s, double tap to hide</string>
+    <string name="accessibility_stepped">Making %1$s, step %2$d of %3$d, %4$s</string>
+    <string name="accessibility_profile_entrance">Double-tap to enter the profile editing page. Current nickname is %1$s, bio is %2$s</string>
+    <string name="accessibility_profile_entrance_fallback">Double-tap to enter the profile editing page</string>
+    <string name="accessibility_heytap_enabled">Switch for enabling OPPO Health related services, currently enabled</string>
+    <string name="accessibility_heytap_disabled">Switch for enabling OPPO Health related services, currently disabled</string>
+    <string name="accessibility_heytap_uninstalled">OPPO Health is not installed</string>
+    <string name="accessibility_heytap_installed">OPPO Health is successfully installed</string>
+    <string name="accessibility_heytap_permitted">OPPO Health is authorized, double tap to revoke authorization</string>
+    <string name="accessibility_heytap_forbidden">OPPO Health is not authorized, double tap to go to authorization page</string>
+
+    <string name="title_stepped">%1$s (%2$d/%3$d)</string>
+    <string name="error_internet">Sorry, a network error has occurred.</string>
+    <string name="take_photo">Take a photo</string>
+
+    <string name="ai_warn">Answer generated by AI, for reference only.</string>
+
+    <string name="proceed">Proceed</string>
+    <string name="heytap_install_health">Install OPPO Health</string>
+    <string name="heytap_install_health_message">You will be redirected to the download page. Continue?</string>
+    <string name="heytap_install_success">OPPO Health has been successfully installed</string>
+    <string name="heytap_permission">Request Permission</string>
+    <string name="heytap_permission_message">You will be redirected to OPPO Health to request permissions. Continue?</string>
+    <string name="heytap_permission_allowed">Permission granted</string>
+    <string name="heytap_permission_error_logout">Login session expired. Please log in to OPPO Health again</string>
+    <string name="heytap_permission_error_cancelled">Permission denied by user. Tap to retry</string>
+    <string name="heytap_permission_error">System error. Please try again later</string>
+    <string name="heytap_revoke_permission">Revoke Permission</string>
+    <string name="heytap_revoke_permission_success">Permission revoked</string>
+    <string name="heytap_revoke_permission_error">Failed to revoke permission</string>
+    <string name="heytap_revoke_permission_message">You are about to revoke OPPO Health permissions. Continue?</string>
+
+    <string name="enable_heytap">Enable OPPO Health Service</string>
+    <string name="installed_heytap">OPPO Health Installed</string>
+    <string name="install_heytap_hint">If not installed, tap here to go to installation page</string>
+    <string name="permission_heytap">OPPO Health Authorized</string>
+    <string name="permission_heytap_hint">Tap to authorize or revoke permissions</string>
+
+    <string name="upload_avatar_success">Avatar uploaded successfully</string>
+    <string name="upload_avatar_error">Failed to upload avatar, please try again later</string>
+    <string name="account_login_failed_data_empty">Login failed: data is empty</string>
+    <string name="account_login_failed">Login failed</string>
+    <string name="account_network_request_failed">Network request failed: %s</string>
+    <string name="account_network_connection_failed">Network connection failed</string>
+    <string name="account_auto_login_fail">No saved login information</string>
+    <string name="account_register_failed_data_empty">Registration failed: data is empty</string>
+    <string name="account_register_failed">Registration failed</string>
+    <string name="account_get_user_info_failed">Failed to retrieve user information</string>
+    <string name="account_update_user_info_failed">Failed to update user information</string>
+    <string name="account_upload_avatar_failed">Failed to upload avatar</string>
+    <string name="account_change_password_failed">Failed to change password</string>
+    <string name="account_refresh_token_empty">Your session has expired, please log in again</string>
+    <string name="account_token_refresh_failed">Failed to refresh your login status, please try logging in manually</string>
+    <string name="account_unknown_error">Unknown error</string>
+    <string name="current_camera">Current camera interface</string>
+</resources>

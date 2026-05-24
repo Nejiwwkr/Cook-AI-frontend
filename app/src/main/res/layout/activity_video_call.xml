@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.activity.VideoCallActivity">
+
+    <!-- 用于显示语音识别结果的 TextView -->
+    <TextView
+        android:id="@+id/textViewRecognizedSpeech"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="点击按钮开始说话..."
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:background="#F0F0F0"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/buttonStartSpeech"
+        app:layout_constraintVertical_chainStyle="packed"
+        android:layout_marginBottom="32dp" />
+
+    <!-- 启动语音识别的按钮 -->
+    <Button
+        android:id="@+id/buttonStartSpeech"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="开始语音识别"
+        app:layout_constraintTop_toBottomOf="@+id/textViewRecognizedSpeech"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

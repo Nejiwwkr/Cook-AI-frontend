@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:background="@color/primary_green"
+    android:animateLayoutChanges="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:fitsSystemWindows="true">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/primary_green"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/backButton"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentStart="true"
+                    android:src="@drawable/back"
+                    android:contentDescription="@string/back_to_last_activity"
+                    app:tint="@android:color/white"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/settings"
+                    android:textColor="@android:color/white"
+                    android:textSize="18sp"
+                    android:layout_centerInParent="true" />
+
+            </RelativeLayout>
+
+        </androidx.appcompat.widget.Toolbar>
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressBar"
+            android:layout_width="match_parent"
+            android:layout_height="4dp"
+            android:visibility="gone"
+            app:trackColor="@color/primary_green"
+            app:indicatorColor="@color/surface_pure"
+            android:indeterminate="true"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:scrollbars="none"
+        android:background="@color/surface_primary">
+
+        <LinearLayout
+            android:id="@+id/setting_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:animateLayoutChanges="true">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/backend_ip"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:importantForAccessibility="yes"
+                    android:focusable="false"
+                    android:labelFor="@id/backendIPEditText"/>
+
+                <EditText
+                    android:id="@+id/backendIPEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="@string/input_backend_ip"
+                    android:padding="12dp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/user_name"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:importantForAccessibility="yes"
+                    android:focusable="false"
+                    android:labelFor="@id/userNameEditText" />
+
+                <EditText
+                    android:id="@+id/userNameEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:hint="@string/user_name_hint"
+                    android:padding="12dp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/language"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <com.nejiwwkr.chatwithdeepseek.fork.ui.view.AutoWrapRadioGroup
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:id="@+id/language_selection">
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_zh"
+                        android:checked="true"
+                        android:id="@+id/zh"/>
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_en"
+                        android:id="@+id/en"/>
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_ja"
+                        android:id="@+id/ja"/>
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_es"
+                        android:id="@+id/es"/>
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_fr"
+                        android:id="@+id/fr"/>
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_ar"
+                        android:id="@+id/ar"/>
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_ru"
+                        android:id="@+id/ru"/>
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/lang_ko"
+                        android:id="@+id/ko"/>
+                </com.nejiwwkr.chatwithdeepseek.fork.ui.view.AutoWrapRadioGroup>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/theme"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <com.nejiwwkr.chatwithdeepseek.fork.ui.view.AutoWrapRadioGroup
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:id="@+id/theme_selection">
+
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/theme_light"
+                        android:id="@+id/light"
+                        android:singleLine="false"
+                        android:maxLines="2"/>
+
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/theme_night"
+                        android:id="@+id/night"
+                        android:singleLine="false"
+                        android:maxLines="2"/>
+
+                    <RadioButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/theme_default"
+                        android:checked="true"
+                        android:id="@+id/default_theme"
+                        android:singleLine="false"
+                        android:maxLines="2"/>
+                </com.nejiwwkr.chatwithdeepseek.fork.ui.view.AutoWrapRadioGroup>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:id="@+id/streamContainer"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp"
+                android:focusable="true"
+                android:importantForAccessibility="yes">
+
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/enable_stream"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="-11dp"
+                    android:layout_marginBottom="-11dp"
+                    android:layout_weight="1"
+                    android:focusable="false"
+                    android:importantForAccessibility="no"/>
+
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="-11dp"
+                    android:layout_marginBottom="-11dp"
+                    android:id="@+id/enableStream"
+                    android:contentDescription="@string/enable_stream"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:importantForAccessibility="no"/>
+
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp"
+                android:id="@+id/streamDelaySetting"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stream_delay"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp"
+                    android:labelFor="@id/delaySeekBar">
+
+                    <SeekBar
+                        android:id="@+id/delaySeekBar"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:max="100"
+                        android:progress="30"/>
+
+                    <TextView
+                        android:id="@+id/delayValueText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="30"
+                        android:importantForAccessibility="no"
+                        android:focusable="false"
+                        android:textSize="14sp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ms"
+                        android:importantForAccessibility="no"
+                        android:focusable="false"
+                        android:textSize="14sp"
+                        android:minWidth="30dp"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/stream_delay_hint"
+                    android:textSize="11sp"
+                    android:textColor="#666"
+                    android:layout_marginTop="4dp" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp"
+                android:id="@+id/recheckContainer"
+                android:focusable="true"
+                android:importantForAccessibility="yes">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/disable_alert"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="-11dp"
+                    android:layout_marginBottom="-11dp"
+                    android:layout_weight="1"
+                    android:focusable="false"
+                    android:importantForAccessibility="no"/>
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="-11dp"
+                    android:layout_marginBottom="-11dp"
+                    android:id="@+id/disable_alert"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:importantForAccessibility="no"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp"
+                android:id="@+id/enableHeytapContainer"
+                android:focusable="true"
+                android:importantForAccessibility="yes">
+
+
+                 <TextView
+                     android:layout_width="0dp"
+                     android:layout_height="wrap_content"
+                     android:text="@string/enable_heytap"
+                     android:textSize="16sp"
+                     android:textStyle="bold"
+                     android:layout_marginTop="-11dp"
+                     android:layout_marginBottom="-11dp"
+                     android:layout_weight="1"
+                     android:focusable="false"
+                     android:importantForAccessibility="no"/>
+
+
+                 <androidx.appcompat.widget.SwitchCompat
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:textSize="16sp"
+                     android:textStyle="bold"
+                     android:layout_marginTop="-11dp"
+                     android:layout_marginBottom="-11dp"
+                     android:id="@+id/enable_heytap"
+                     android:clickable="false"
+                     android:focusable="false"
+                     android:importantForAccessibility="no"/>
+
+
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp"
+                android:id="@+id/downloadContainer"
+                android:focusable="true"
+                android:importantForAccessibility="yes"
+                android:visibility="gone">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/installed_heytap"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="-11dp"
+                        android:layout_marginBottom="-11dp"
+                        android:layout_weight="1"
+                        android:focusable="false"
+                        android:importantForAccessibility="no"
+                        android:layout_gravity="center_vertical"/>
+
+
+                    <CheckBox
+                        android:id="@+id/checkboxDownloaded"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="false"
+                        android:focusable="false"
+                        android:checked="false"
+                        android:layout_marginTop="-11dp"
+                        android:layout_marginBottom="-11dp"
+                        android:importantForAccessibility="no" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/install_heytap_hint"
+                    android:textSize="11sp"
+                    android:textColor="#666"
+                    android:layout_marginTop="4dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:background="@drawable/setting_item_background"
+                android:layout_marginBottom="8dp"
+                android:id="@+id/permissionContainer"
+                android:focusable="true"
+                android:importantForAccessibility="yes"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="@string/permission_heytap"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="-11dp"
+                        android:layout_marginBottom="-11dp"
+                        android:layout_weight="1"
+                        android:focusable="false"
+                        android:importantForAccessibility="no"
+                        android:layout_gravity="center_vertical"/>
+
+
+                    <CheckBox
+                        android:id="@+id/checkboxPermitted"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="false"
+                        android:focusable="false"
+                        android:checked="false"
+                        android:layout_marginTop="-11dp"
+                        android:layout_marginBottom="-11dp"
+                        android:importantForAccessibility="no" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/permission_heytap_hint"
+                    android:textSize="11sp"
+                    android:textColor="#666"
+                    android:layout_marginTop="4dp" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/saveButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/save_setting"
+                android:background="@drawable/green_rect"
+                android:textAllCaps="false"
+                android:backgroundTint="@color/primary_green"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

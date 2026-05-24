@@ -1,0 +1,337 @@
+<resources>
+    <string name="app_name">TastyTime Assistant</string>
+    <string name="default_assist_name">TastyTime Assistant</string>
+    <string name="settings">Настройки</string>
+    <string name="user_name">Ваше имя</string>
+    <string name="user_name_hint">Введите ваш псевдоним</string>
+    <string name="save_setting">Сохранить настройки</string>
+    <string name="main_input_hint">Введите сообщение…</string>
+    <string name="main_send">Отправить</string>
+    <string name="language">Язык</string>
+    <string name="default_user_name">Вы</string>
+    <string name="main_sending">Отправка</string>
+    <string name="api_key_required">Требуется API-ключ</string>
+    <string name="api_key">API-ключ</string>
+    <string name="api_key_hint">Введите ваш DeepSeek API-ключ</string>
+    <string name="enable_stream">Включить потоковый вывод</string>
+    <string name="stream_delay">Задержка анимации потокового вывода</string>
+    <string name="stream_delay_hint">Потоковый вывод имеет низкую задержку; задержка анимации может сделать чтение более комфортным.</string>
+    <plurals name="select_delete">
+        <item quantity="one">Выбрано: %d элемент</item>
+        <item quantity="few">Выбрано: %d элемента</item>
+        <item quantity="many">Выбрано: %d элементов</item>
+        <item quantity="other">Выбрано: %d элемента</item>
+    </plurals>
+    <plurals name="dialog_count">
+        <item quantity="one">%d сообщение</item>
+        <item quantity="few">%d сообщения</item>
+        <item quantity="many">%d сообщений</item>
+        <item quantity="other">%d сообщения</item>
+    </plurals>
+    <string name="input_title">Введите название диалога</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="history">История</string>
+    <string name="save_dialog">Сохранить диалог</string>
+    <string name="new_dialog">Новый диалог</string>
+    <string name="more_settings">Дополнительные настройки</string>
+    <string name="clear_dialog">Очистить текущий диалог</string>
+    <string name="copy">Копировать</string>
+    <string name="edit">Редактировать</string>
+    <string name="save_success">Диалог сохранён</string>
+    <string name="save_fail">Не удалось сохранить: %s</string>
+    <string name="save">Сохранить</string>
+    <string name="save_and_new">Сохранить и создать новый</string>
+    <string name="non_save_and_new">Создать новый без сохранения</string>
+    <string name="new_success">Создан новый диалог</string>
+    <string name="save_and_new_success">Сохранено и создан новый диалог</string>
+    <string name="unsaved_check">Текущий диалог не сохранён. Сохранить сначала?</string>
+    <string name="unnamed_dialog">Безымянный диалог</string>
+    <string name="select_to_delete_first">Пожалуйста, сначала выберите диалог(и) для удаления</string>
+    <string name="delete_dialog">Удалить диалог</string>
+    <string name="delete_success">Выбранные диалоги удалены</string>
+    <string name="select_delete_check">Удалить %d выбранных диалогов?</string>
+    <string name="non_save">Не сохранять</string>
+    <string name="load_fail">Не удалось загрузить %s</string>
+    <string name="disable_alert">Отключить проверочное предупреждение</string>
+
+    <string name="tool_unknown_call">Неизвестный вызов инструмента: %s</string>
+    <string name="tool_error_call">Ошибка выполнения инструмента: %s</string>
+    <string name="tool_success_current_time">Текущее время: %s</string>
+    <string name="tool_success_toast_showed">Toast показан: %s</string>
+    <string name="tool_success_alertdialog_selected">Пользователь выбрал: %s</string>
+    <string name="tool_success_random">Сгенерировано случайное число: %s</string>
+    <string name="tool_success_battery">Текущий заряд телефона: %s</string>
+    <string name="tool_success_brightness">Яркость приложения установлена: %.2f</string>
+    <string name="tool_error_brightness">Не удалось получить параметры окна</string>
+    <string name="tool_error_empty_search">Соответствующих результатов не найдено. Попробуйте другой ключевое слово.</string>
+    <string name="tool_success_search">Найдено результатов: %1$d\n\n%2$s</string>
+    <string name="tool_success_search_internal">Название: %1$s Ссылка: %2$s Описание: %3$s</string>
+    <string name="tool_desc_for_user_time">Получить текущую дату и время</string>
+    <string name="tool_desc_for_user_toast">Показать toast-сообщение на экране</string>
+    <string name="tool_desc_for_user_alert">Показать диалоговое окно с вариантами на экране</string>
+    <string name="tool_desc_for_user_random">Сгенерировать случайное число</string>
+    <string name="tool_result">Результат вызова инструмента</string>
+
+    <string name="tool_desc_time">Получить текущую дату и время</string>
+
+    <string name="tool_desc_toast">Показать toast-сообщение на экране</string>
+    <string name="tool_param_toast">Сообщение для отображения</string>
+    <string name="tool_param_length_toast">Длительность отображения</string>
+
+    <string name="tool_desc_alert">Показать диалоговое окно с вариантами на экране</string>
+    <string name="tool_param_title_alert">Заголовок диалогового окна</string>
+    <string name="tool_param_message_alert">Сообщение диалогового окна</string>
+    <string name="tool_param_positive_alert">Текст кнопки подтверждения</string>
+    <string name="tool_param_negative_alert">Текст кнопки отмены</string>
+    <string name="tool_param_neutral_alert">Текст нейтральной кнопки</string>
+
+    <string name="tool_desc_random">Сгенерировать случайное число</string>
+    <string name="tool_param_min_random">Минимальное значение случайного числа</string>
+    <string name="tool_param_max_random">Максимальное значение случайного числа</string>
+    <string name="tool_param_count_random">Количество случайных значений, по умолчанию 1</string>
+    <string name="tool_param_kind_random">Тип случайных значений, по умолчанию double</string>
+
+    <string name="theme">Тема</string>
+    <string name="theme_light">Светлый режим</string>
+    <string name="theme_night">Тёмный режим</string>
+    <string name="theme_default">Как в системе</string>
+
+    <string name="modify_content">Изменить содержимое</string>
+    <string name="modify_success">Изменение успешно</string>
+    <string name="undo_success">Отмена успешна</string>
+    <string name="modify_info">Изменено с \"%1$s\" на \"%2$s\"</string>
+    <string name="undo_info">Отменено \"%s\"</string>
+    <string name="delete_info">Удалено \"%s\"</string>
+    <string name="input_modify_hint">Введите изменённое содержимое</string>
+
+    <string name="tool_desc_for_user_search_ingredients">Поиск ингредиентов по названию, категории, вкусу, текстуре и т.д. (Для поиска используйте ключевые слова на английском)</string>
+    <string name="tool_desc_search_ingredients">Поиск в базе ингредиентов с различными фильтрами (Для поиска используйте ключевые слова на английском)</string>
+    <string name="tool_param_name_ingredients">Название ингредиента (нечёткое соответствие, используйте английский)</string>
+    <string name="tool_param_category_ingredients">Категория ингредиента (например, vegetable, meat, fruit, используйте английский)</string>
+    <string name="tool_param_flavor_ingredients">Вкусовой профиль (например, sweet, salty, sour, используйте английский)</string>
+    <string name="tool_param_texture_ingredients">Текстура (например, crispy, soft, tender, используйте английский)</string>
+    <string name="tool_param_seasonality_ingredients">Сезонность (например, spring, summer, используйте английский)</string>
+    <string name="tool_param_tags_ingredients">Теги (разделяйте несколько тегов запятыми, используйте английский)</string>
+    <string name="tool_param_limit_ingredients">Ограничение на количество возвращаемых результатов</string>
+
+    <string name="tool_desc_for_user_search_recipes">Поиск рецептов по названию, кухне, сложности, времени и т.д. (Для поиска используйте ключевые слова на английском)</string>
+    <string name="tool_desc_search_recipes">Поиск в базе рецептов с различными фильтрами (Для поиска используйте ключевые слова на английском)</string>
+    <string name="tool_param_title_recipes">Название рецепта (нечёткое соответствие, используйте английский)</string>
+    <string name="tool_param_cuisine_recipes">Тип кухни (например, Chinese, Western, Japanese, используйте английский)</string>
+    <string name="tool_param_difficulty_recipes">Сложность приготовления (например, easy, medium, hard, используйте английский)</string>
+    <string name="tool_param_max_time_recipes">Максимальное время приготовления (минуты)</string>
+    <string name="tool_param_limit_recipes">Ограничение на количество возвращаемых результатов</string>
+
+    <string name="tool_desc_for_user_recipe_by_ingredient">Найти рецепты, связанные с конкретным названием ингредиента (Используйте название ингредиента на английском)</string>
+    <string name="tool_desc_recipe_by_ingredient">Найти рецепты, использующие конкретный ингредиент (Используйте название ингредиента на английском)</string>
+    <string name="tool_param_ingredient_name">Название ингредиента (используйте английский)</string>
+    <string name="tool_param_available_ingredients_fuzzy_item">Доступные ингредиенты (используйте английский)</string>
+
+    <string name="tool_desc_for_user_fuzzy_search">Нечёткий поиск рецептов с использованием описания на естественном языке (Описывайте на английском)</string>
+    <string name="tool_desc_fuzzy_search">Поиск рецептов с использованием описания на естественном языке, поддерживает предпочтения по ингредиентам и кухне (Описывайте на английском)</string>
+    <string name="tool_param_description_fuzzy">Описание на естественном языке (например, "I want spicy chicken", используйте английский)</string>
+    <string name="tool_param_available_ingredients">Список доступных ингредиентов (используйте английский)</string>
+    <string name="tool_param_cuisine_preference">Предпочтение по кухне (используйте английский)</string>
+    <string name="tool_param_max_cooking_time">Максимальное время приготовления (минуты)</string>
+
+    <string name="tool_desc_for_user_smart_recommendation">Умная рекомендация рецептов на основе доступных ингредиентов (Используйте названия ингредиентов на английском)</string>
+    <string name="tool_desc_smart_recommendation">Интеллектуальная рекомендация подходящих рецептов на основе доступных ингредиентов (Используйте названия ингредиентов на английском)</string>
+    <string name="tool_param_available_ingredients_smart">Список доступных ингредиентов (используйте английский)</string>
+    <string name="tool_param_max_cooking_time_smart">Ограничение по максимальному времени приготовления</string>
+    <string name="tool_param_cuisine_preference_smart">Предпочтение по кухне (используйте английский)</string>
+
+    <string name="tool_desc_for_user_recipe_detail">Просмотреть подробную информацию о рецепте</string>
+    <string name="tool_desc_recipe_detail">Получить полную информацию об указанном рецепте</string>
+    <string name="tool_param_recipe_id">ID рецепта</string>
+
+    <string name="tool_desc_for_user_gfp">Вывести рецепт и отобразить страницу подготовки</string>
+    <string name="tool_desc_gfp">Отобразить вход на страницу подготовки, позволяя пользователю просмотреть рецепт, который будет приготовлен. Должен вызываться при каждом создании рецепта.</string>
+    <string name="tool_param_tittle_gfp">Название рецепта</string>
+    <string name="tool_param_prep_time_gfp">Примерное время подготовки</string>
+    <string name="tool_param_cook_time_gfp">Примерное время приготовления</string>
+    <string name="tool_param_complexity_gfp">Уровень сложности рецепта, 0/1/2/3</string>
+    <string name="tool_param_ingredients_gfp">Список необходимых ингредиентов</string>
+    <string name="tool_param_ingredients_item_gfp">Конкретное название ингредиента</string>
+    <string name="tool_param_steps_gfp">Список шагов приготовления</string>
+    <string name="tool_param_steps_item_gfp">Конкретный шаг, максимально подробно, без ограничений на слова или формат</string>
+
+    <string name="tool_desc_for_user_ingredient_detail">Просмотреть подробную информацию об ингредиенте</string>
+    <string name="tool_desc_ingredient_detail">Получить полную информацию об указанном ингредиенте</string>
+    <string name="tool_param_ingredient_id">ID ингредиента</string>
+
+    <string name="tool_desc_for_user_weight">Получить ваш вес через OPPO Health</string>
+    <string name="tool_desc_weight">Получить вес пользователя через OPPO Health</string>
+    <string name="tool_desc_for_user_strength">Получить данные о силовых тренировках через OPPO Health</string>
+    <string name="tool_desc_strength">Получить данные о силовых тренировках пользователя через OPPO Health</string>
+    <string name="tool_desc_for_user_sports">Получить сводку данных о спортивных активностях через OPPO Health</string>
+    <string name="tool_desc_sports">## Получение сводки данных о спортивных активностях пользователя через OPPO Health
+### Спортивные активности
+
+| Название активности | Тип (SportMode) | Название активности | Тип (SportMode) | Название активности | Тип (SportMode) |
+|---------------------|-----------------|---------------------|-----------------|---------------------|-----------------|
+| Прогулка на улице | 1 | Бег для похудения на улице | 17 | Беговые курсы (в помещении) | 43 |
+| Бег на улице | 2 | Бег для похудения в помещении | 18 | Беговые курсы (на улице) | 44 |
+| Велосипед на улице | 3 | Прогулка в помещении | 19 | Фитнес-тестирование | 127 |
+| Плавание в бассейне | 7 | Беговая дорожка | 21 | Паркур | 505 |
+| Бег в помещении | 10 | Марафон | 22 | Трекинг | 506 |
+| Функциональный бег на улице | 13 | Альпинизм | 36 | Выгул собаки | 905 |
+| Функциональный бег в помещении | 14 | Трейл | 37 | Пользовательская активность на улице | 1001 |
+| Легкий бег на 5 км на улице | 15 | Автоопределение бега | 40 | Пользовательская активность в помещении | 1002 |
+| Легкий бег на 5 км в помещении | 16 | Автоопределение ходьбы | 41 | Пользовательская активность на воде | 1003 |
+
+**Поля возвращаемых данных**:
+Время начала (сек), время окончания (сек), тип активности, средний пульс (уд/мин), средний темп (с/км), лучший темп (с/км), средняя частота шагов (шаг/мин), лучшая частота шагов (шаг/мин), общий расход (ккал), общая дистанция (м), общее количество шагов, общая продолжительность (сек), тип устройства (Watch/Band/WATCH2/BAND2/WATCH3/WATCH3PRO/BANDHSB/и другие модели)
+
+---
+
+### Фитнес-активности
+Определение: все активности, не входящие в категорию спортивных
+
+**Поля возвращаемых данных**:
+Время начала (сек), время окончания (сек), тип активности, средний пульс (уд/мин), название курса, количество завершенных курсов, расход калорий за тренировку (ккал), продолжительность тренировки (сек), тип устройства (Watch/Band/WATCH2/BAND2/WATCH3/WATCH3PRO/BANDHSB/и другие модели)
+</string>
+    <string name="tool_param_days">Получить данные за указанное количество дней до сегодняшнего дня,</string>
+
+    <string name="backend_ip">Адрес сервера</string>
+    <string name="input_backend_ip">Введите адрес сервера</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_recipe">Рецепты</string>
+    <string name="nav_community">Сообщество</string>
+    <string name="nav_about">Профиль</string>
+    <string name="home_search_hint">Поиск рецептов, ингредиентов, людей и публикаций</string>
+    <string name="daily_recommendation">Сегодняшние рекомендации</string>
+    <string name="take_photo_for_recipe">Сфотографировать блюдо</string>
+    <string name="my_health_info">Моё здоровье</string>
+    <string name="health_degree">Моё здоровье: %d</string>
+    <string name="cooking_degree">Общий рейтинг: %d</string>
+    <string name="cooking_process">Прогресс готовки: %1$d/%2$d</string>
+    <string name="goto_chat">Чат с CookAI</string>
+    <string name="display_name">Никнейм</string>
+    <string name="display_id">ID: %s</string>
+    <string name="bio_description">Пользователь ещё ничего не написал~</string>
+    <string name="following">Подписки</string>
+    <string name="fans">Подписчики</string>
+    <string name="likes">Лайки</string>
+    <string name="my_collect">Моё избранное</string>
+
+
+    <string name="login_title">С возвращением</string>
+    <string name="login_proceed">Войдите, чтобы продолжить</string>
+    <string name="login_fail">Ошибка входа: %s</string>
+    <string name="login_success">Вход выполнен успешно</string>
+    <string name="login_auto_fail">Автоматический вход не удался, войдите вручную</string>
+    <string name="register_title">Добро пожаловать в CookAI</string>
+    <string name="register_proceed">Зарегистрируйтесь, чтобы продолжить</string>
+    <string name="register_fail">Ошибка регистрации: %s</string>
+    <string name="register_success">Регистрация прошла успешно</string>
+
+    <string name="empty_account_warn">Введите имя пользователя</string>
+    <string name="empty_password_warn">Введите пароль</string>
+    <string name="invalid_length_account_warn">Имя пользователя не может быть длиннее 20 символов</string>
+    <string name="invalid_length_password_warn">Пароль должен содержать от 6 до 20 символов</string>
+    <string name="back_to_last_activity">Вернуться назад</string>
+    <string name="self_proile">Личная информация</string>
+    <string name="avatar">Аватар</string>
+    <string name="nickname">Никнейм</string>
+    <string name="input_new_nickname">Введите новый никнейм</string>
+    <string name="bio">Статус</string>
+    <string name="input_new_bio">Введите новый статус</string>
+    <string name="phone_number">Номер телефона</string>
+    <string name="modify_phone_number">Изменить номер телефона</string>
+    <string name="email">Электронная почта</string>
+    <string name="modify_email">Изменить email</string>
+    <string name="logout">Выйти</string>
+    <string name="save_personal_info">Сохранить информацию</string>
+    <string name="click_and_modify_avatar">Нажмите, чтобы изменить аватар</string>
+    <string name="ingredients_list">Список ингредиентов</string>
+    <string name="cooking_steps">Шаги приготовления</string>
+    <string name="start_cooking">Начать готовку</string>
+    <string name="preparation_time">Время подготовки</string>
+    <string name="cooking_time">Время приготовления</string>
+    <string name="skill_level">Сложность</string>
+    <string name="preparation_image_view">Фото, сделанное вами для распознавания блюда</string>
+    <string name="next_step">Далее</string>
+    <string name="prev_step">Назад</string>
+
+    <string name="prompt_for_image_extraction">Что изображено на фото?</string>
+    <string name="prompt_for_go_for_preparation">Немедленно создай рецепт и покажи экран подготовки с помощью go_for_preparation. Не обсуждай, не переспрашивай требования. Если будут дополнительные пожелания, я сообщу, сейчас их нет.</string>
+
+    <string name="camera_required">Для использования этой функции требуется разрешение на доступ к камере</string>
+    <string name="camera_init_fail">Ошибка запуска камеры: %s</string>
+    <string name="camera_capturing">Фотографирование…</string>
+    <string name="camera_fail">Ошибка съёмки: %s</string>
+    <string name="camera_analyzing">Фото сохранено, идёт анализ…</string>
+    <string name="camera_analyzing_fail">Ошибка анализа: %s</string>
+    <string name="login">Войти</string>
+    <string name="register">Регистрация</string>
+    <string name="account">Аккаунт (никнейм/email/телефон)</string>
+    <string name="password">Пароль</string>
+    <string name="password_input_check">Повторите пароль</string>
+    <string name="inconsistent_password_warn">Пароли не совпадают, повторите ввод.</string>
+
+    <string name="go_for_preparation">Нажмите, чтобы начать подготовку</string>
+
+    <string name="accessibility_spoken_by">%1$s сказал: %2$s</string>
+    <string name="accessibility_photo_interpreter">На этом изображении: %s</string>
+    <string name="accessibility_stream_enabled">Переключатель потокового вывода, текущее состояние включено</string>
+    <string name="accessibility_stream_disabled">Переключатель потокового вывода, текущее состояние отключено</string>
+    <string name="accessibility_recheck_enabled">Переключатель предупреждения о повторной проверке, текущее состояние отключено</string>
+    <string name="accessibility_recheck_disabled">Переключатель предупреждения о повторной проверке, текущее состояние включено</string>
+    <string name="accessibility_unfold_tool">Инструмент выполнен, дважды нажмите, чтобы развернуть</string>
+    <string name="accessibility_fold_tool">Инструмент выполнен, %s, дважды нажмите, чтобы скрыть</string>
+    <string name="accessibility_stepped">Создание %1$s, шаг %2$d из %3$d, %4$s</string>
+    <string name="accessibility_profile_entrance">Дважды нажмите для входа в редактор профиля. Текущее имя: %1$s, статус: %2$s</string>
+    <string name="accessibility_profile_entrance_fallback">Дважды нажмите для входа в редактор профиля</string>
+    <string name="accessibility_heytap_enabled">Переключатель для включения сервисов OPPO Health, в данный момент включён</string>
+    <string name="accessibility_heytap_disabled">Переключатель для включения сервисов OPPO Health, в данный момент выключен</string>
+    <string name="accessibility_heytap_uninstalled">OPPO Health не установлено</string>
+    <string name="accessibility_heytap_installed">OPPO Health успешно установлено</string>
+    <string name="accessibility_heytap_permitted">OPPO Health авторизовано, дважды нажмите, чтобы отменить авторизацию</string>
+    <string name="accessibility_heytap_forbidden">OPPO Health не авторизовано, дважды нажмите для перехода на страницу авторизации</string>
+
+    <string name="title_stepped">%1$s (шаг %2$d/%3$d)</string>
+    <string name="error_internet">Извините, произошла сетевая ошибка.</string>
+    <string name="take_photo">Сделать фото</string>
+
+    <string name="ai_warn">Ответ сгенерирован ИИ и предназначен только для ознакомления.</string>
+
+    <string name="proceed">Продолжить</string>
+    <string name="heytap_install_health">Установить OPPO Health</string>
+    <string name="heytap_install_health_message">Вы будете перенаправлены на страницу загрузки. Продолжить?</string>
+    <string name="heytap_install_success">OPPO Health успешно установлен</string>
+    <string name="heytap_permission">Запросить разрешение</string>
+    <string name="heytap_permission_message">Вы будете перенаправлены в OPPO Health для запроса разрешений. Продолжить?</string>
+    <string name="heytap_permission_allowed">Разрешение предоставлено</string>
+    <string name="heytap_permission_error_logout">Срок действия сеанса истёк. Пожалуйста, войдите в OPPO Health снова</string>
+    <string name="heytap_permission_error_cancelled">Пользователь отклонил разрешение. Нажмите, чтобы повторить</string>
+    <string name="heytap_permission_error">Системная ошибка. Пожалуйста, повторите попытку позже</string>
+    <string name="heytap_revoke_permission">Отозвать разрешение</string>
+    <string name="heytap_revoke_permission_success">Разрешение отозвано</string>
+    <string name="heytap_revoke_permission_error">Не удалось отозвать разрешение</string>
+    <string name="heytap_revoke_permission_message">Вы собираетесь отозвать разрешения OPPO Health. Продолжить?</string>
+
+    <string name="enable_heytap">Включить сервис OPPO Health</string>
+    <string name="installed_heytap">OPPO Health установлен</string>
+    <string name="install_heytap_hint">Если не установлен, нажмите здесь для перехода на страницу установки</string>
+    <string name="permission_heytap">OPPO Health авторизован</string>
+    <string name="permission_heytap_hint">Нажмите, чтобы авторизовать или отозвать разрешения</string>
+    <string name="upload_avatar_success">Аватар успешно загружен</string>
+    <string name="upload_avatar_error">Не удалось загрузить аватар, попробуйте позже</string>
+    <string name="account_login_failed_data_empty">Ошибка входа: данные отсутствуют</string>
+    <string name="account_login_failed">Ошибка входа</string>
+    <string name="account_network_request_failed">Ошибка сетевого запроса: %s</string>
+    <string name="account_network_connection_failed">Ошибка подключения к сети</string>
+    <string name="account_auto_login_fail">Нет сохранённых данных для входа</string>
+    <string name="account_register_failed_data_empty">Ошибка регистрации: данные отсутствуют</string>
+    <string name="account_register_failed">Ошибка регистрации</string>
+    <string name="account_get_user_info_failed">Не удалось получить данные пользователя</string>
+    <string name="account_update_user_info_failed">Не удалось обновить данные пользователя</string>
+    <string name="account_upload_avatar_failed">Не удалось загрузить аватар</string>
+    <string name="account_change_password_failed">Не удалось изменить пароль</string>
+    <string name="account_refresh_token_empty">Ваша сессия истекла, пожалуйста, войдите снова</string>
+    <string name="account_token_refresh_failed">Не удалось обновить сессию, попробуйте войти вручную</string>
+    <string name="account_unknown_error">Неизвестная ошибка</string>
+    <string name="current_camera">Текущий интерфейс камеры</string>
+</resources>

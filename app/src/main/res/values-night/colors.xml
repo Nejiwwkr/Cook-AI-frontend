@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surface_pure">#FF242424</color>
+    <color name="surface_primary">#FF121212</color>
+    <color name="surface_secondary">#212121</color>
+
+    <color name="surface_blue">#FF2A3647</color>
+    <color name="highlight_blue">#415162</color>
+    <color name="surface_red">#4D3136</color>
+    <color name="surface_green">#FF2A3A2B</color>
+    <color name="surface_yellow">#FF3A3525</color>
+    <color name="surface_purple">#31253A</color>
+
+    <color name="separator">#4D4D4D</color>
+
+    <color name="primary_red">#FF6E6B</color>
+    <color name="primary_blue">#6AABFF</color>
+    <color name="secondary_blue">#456CC8</color>
+    <color name="surface_variant_blue">#404D62</color>
+
+    <color name="primary_green">#6BCC5A</color>
+    <color name="primary_green_dark">#61A655</color>
+    <color name="highlight_green">#5AD679</color>
+    <color name="secondary_green">#3A8C24</color>
+    <color name="contrast_text">#121212</color>
+    <color name="icon">#6F6F6F</color>
+    <color name="colorSecondaryContainer">#2C3D28</color>
+    <color name="surface_variant_green">#40493D</color>
+    <color name="text_primary">#E0E0E0</color>
+</resources>

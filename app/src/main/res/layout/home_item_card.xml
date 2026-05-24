@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 卡片根布局 - 使用 CardView 实现漂亮阴影和圆角 -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:cardMaxElevation="0dp">
+
+    <!-- 内部使用 FrameLayout 层叠图片和文字 -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- 图片占满整个卡片 -->
+        <ImageView
+            android:id="@+id/homeCardImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:importantForAccessibility="no"
+            android:focusable="false"/>
+
+        <!-- 标题悬浮在图片底部，带半透明背景 -->
+        <TextView
+            android:id="@+id/homeCardTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:padding="16dp"
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:importantForAccessibility="no"
+            android:focusable="false" />
+
+        <!-- 可选：点击遮罩层，用于点击反馈 -->
+        <View
+            android:id="@+id/clickOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="?android:attr/selectableItemBackground"
+            android:importantForAccessibility="yes"
+            android:focusable="true" />
+
+    </FrameLayout>
+
+</com.google.android.material.card.MaterialCardView>

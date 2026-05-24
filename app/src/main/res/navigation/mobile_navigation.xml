@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.nejiwwkr.chatwithdeepseek.fork.ui.activity.front.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_recipe"
+        android:name="com.nejiwwkr.chatwithdeepseek.fork.ui.activity.front.recipe.RecipeFragment"
+        android:label="@string/nav_recipe"
+        tools:layout="@layout/fragment_recipe" />
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.nejiwwkr.chatwithdeepseek.fork.ui.activity.front.dashboard.DashboardFragment"
+        android:label="@string/nav_community"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.nejiwwkr.chatwithdeepseek.fork.ui.activity.front.notifications.NotificationsFragment"
+        android:label="@string/nav_about"
+        tools:layout="@layout/fragment_notifications" />
+</navigation>

@@ -1,0 +1,337 @@
+<resources>
+    <string name="app_name">Asistente Comida y Tiempo</string>
+    <string name="default_assist_name">Asistente Comida y Tiempo</string>
+    <string name="settings">Configuración</string>
+    <string name="user_name">Tu nombre</string>
+    <string name="user_name_hint">Ingresa tu apodo</string>
+    <string name="save_setting">Guardar configuración</string>
+    <string name="main_input_hint">Escribe un mensaje…</string>
+    <string name="main_send">Enviar</string>
+    <string name="main_sending">Enviando…</string>
+    <string name="language">Idioma</string>
+    <string name="default_user_name">Tú</string>
+    <string name="api_key_required">Se requiere clave API</string>
+    <string name="api_key">Clave API</string>
+    <string name="api_key_hint">Ingresa tu clave API de DeepSeek</string>
+    <string name="enable_stream">Habilitar salida en flujo</string>
+    <string name="stream_delay">Retraso de animación en flujo</string>
+    <string name="stream_delay_hint">El retraso de salida en flujo es bajo. Un mayor retraso de animación facilita la lectura</string>
+    <plurals name="select_delete">
+        <item quantity="one">Seleccionado: %d elemento</item>
+        <item quantity="other">Seleccionados: %d elementos</item>
+    </plurals>
+    <plurals name="dialog_count">
+        <item quantity="one">%d mensaje</item>
+        <item quantity="other">%d mensajes</item>
+    </plurals>
+    <string name="input_title">Ingresa título del diálogo</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="history">Historial</string>
+    <string name="save_dialog">Guardar diálogo</string>
+    <string name="new_dialog">Nuevo diálogo</string>
+    <string name="more_settings">Más configuraciones</string>
+    <string name="clear_dialog">Limpiar registros de diálogo actual</string>
+    <string name="copy">Copiar</string>
+    <string name="edit">Editar</string>
+    <string name="save_success">Diálogo guardado</string>
+    <string name="save_fail">Error al guardar%s</string>
+    <string name="save">Guardar</string>
+    <string name="save_and_new">Guardar y crear nuevo</string>
+    <string name="non_save_and_new">Crear nuevo sin guardar</string>
+    <string name="new_success">Nuevo diálogo creado</string>
+    <string name="save_and_new_success">Guardado y nuevo diálogo creado</string>
+    <string name="unsaved_check">El diálogo actual no está guardado. ¿Guardarlo primero?</string>
+    <string name="unnamed_dialog">Diálogo sin nombre</string>
+    <string name="select_to_delete_first">Selecciona primero los diálogos a eliminar</string>
+    <string name="delete_dialog">Eliminar diálogo</string>
+    <string name="delete_success">Diálogos seleccionados eliminados</string>
+    <string name="select_delete_check">¿Estás seguro de eliminar los %d diálogos seleccionados?</string>
+    <string name="non_save">No guardar</string>
+    <string name="load_fail">Error al cargar%s</string>
+    <string name="disable_alert">Deshabilitar advertencia de selección múltiple</string>
+
+    <string name="tool_unknown_call">Llamada a herramienta desconocida: %s</string>
+    <string name="tool_error_call">Error al ejecutar la herramienta: %s</string>
+    <string name="tool_success_current_time">La hora actual es: %s</string>
+    <string name="tool_success_toast_showed">Notificación mostrada: %s</string>
+    <string name="tool_success_alertdialog_selected">El usuario seleccionó: %s</string>
+    <string name="tool_success_random">Número aleatorio generado: %s</string>
+    <string name="tool_success_battery">Batería del teléfono: %s</string>
+    <string name="tool_success_brightness">Brillo de la aplicación ajustado a: %.2f</string>
+    <string name="tool_error_brightness">No se pueden obtener parámetros de ventana</string>
+    <string name="tool_error_empty_search">No se encontraron resultados relevantes. Prueba con otras palabras clave.</string>
+    <string name="tool_success_search">Se encontraron %1$d resultados:\n\n%2$s  </string>
+    <string name="tool_success_search_internal">Título: %1$s Enlace: %2$s Descripción: %3$s </string>
+
+    <string name="tool_desc_for_user_time">Obtener fecha y hora actual</string>
+    <string name="tool_desc_for_user_toast">Mostrar notificación en pantalla</string>
+    <string name="tool_desc_for_user_alert">Mostrar cuadro de diálogo con opciones en pantalla</string>
+    <string name="tool_desc_for_user_random">Generar número aleatorio</string>
+    <string name="tool_result">Resultado de ejecución de herramienta</string>
+
+
+    <string name="tool_desc_time">Obtener fecha y hora actual</string>
+
+    <string name="tool_desc_toast">Mostrar notificación en pantalla</string>
+    <string name="tool_param_toast">Mensaje a mostrar</string>
+    <string name="tool_param_length_toast">Duración de visualización</string>
+
+    <string name="tool_desc_alert">Mostrar cuadro de diálogo con opciones en pantalla</string>
+    <string name="tool_param_title_alert">Título del cuadro de diálogo</string>
+    <string name="tool_param_message_alert">Cuerpo del mensaje del cuadro de diálogo</string>
+    <string name="tool_param_positive_alert">Opción afirmativa del cuadro de diálogo</string>
+    <string name="tool_param_negative_alert">Opción negativa/cancelar del cuadro de diálogo</string>
+    <string name="tool_param_neutral_alert">Opción neutra del cuadro de diálogo</string>
+
+    <string name="tool_desc_random">Generar número aleatorio</string>
+    <string name="tool_param_min_random">Valor mínimo del número aleatorio</string>
+    <string name="tool_param_max_random">Valor máximo del número aleatorio</string>
+    <string name="tool_param_count_random">Cantidad de números aleatorios (por defecto 1)</string>
+    <string name="tool_param_kind_random">Tipo de número aleatorio (por defecto double)</string>
+
+    <string name="theme">Tema</string>
+    <string name="theme_light">Modo claro</string>
+    <string name="theme_night">Modo oscuro</string>
+    <string name="theme_default">Seguir sistema</string>
+
+    <string name="modify_content">Modificar contenido</string>
+    <string name="modify_success">Modificación exitosa</string>
+    <string name="undo_success">Deshacer exitoso</string>
+    <string name="modify_info">\"%1$s\" modificado a \"%2$s\"</string>
+    <string name="undo_info">\"%s\" deshecho</string>
+    <string name="delete_info">\"%s\" eliminado</string>
+    <string name="input_modify_hint">Ingresa el contenido modificado</string>
+    <!-- Nuevas cadenas de descripción de herramientas -->
+    <string name="tool_desc_for_user_search_ingredients">Buscar ingredientes. Se puede filtrar por nombre, categoría, sabor, textura, etc. (Por favor, usa palabras clave en inglés)</string>
+    <string name="tool_desc_search_ingredients">Buscar en base de datos de ingredientes con múltiples criterios de filtro (Por favor, usa palabras clave en inglés)</string>
+    <string name="tool_param_name_ingredients">Nombre del ingrediente (coincidencia aproximada, usa inglés)</string>
+    <string name="tool_param_category_ingredients">Categoría del ingrediente (ej. vegetal, carne, fruta, etc., usa inglés)</string>
+    <string name="tool_param_flavor_ingredients">Características de sabor (ej. dulce, salado, ácido, etc., usa inglés)</string>
+    <string name="tool_param_texture_ingredients">Características de textura (ej. crujiente, suave, tierno, etc., usa inglés)</string>
+    <string name="tool_param_seasonality_ingredients">Temporada de disponibilidad (ej. primavera, verano, etc., usa inglés)</string>
+    <string name="tool_param_tags_ingredients">Etiquetas (múltiples separadas por comas, usa inglés)</string>
+    <string name="tool_param_limit_ingredients">Límite de cantidad de resultados</string>
+
+    <string name="tool_desc_for_user_search_recipes">Buscar recetas. Se puede filtrar por título, tipo de cocina, dificultad, tiempo, etc. (Por favor, usa palabras clave en inglés)</string>
+    <string name="tool_desc_search_recipes">Buscar en base de datos de recetas con múltiples criterios de filtro (Por favor, usa palabras clave en inglés)</string>
+    <string name="tool_param_title_recipes">Título de la receta (coincidencia aproximada, usa inglés)</string>
+    <string name="tool_param_cuisine_recipes">Tipo de cocina (ej. china, occidental, japonesa, etc., usa inglés)</string>
+    <string name="tool_param_difficulty_recipes">Dificultad de cocción (ej. fácil, media, difícil, usa inglés)</string>
+    <string name="tool_param_max_time_recipes">Tiempo máximo de cocción (minutos)</string>
+    <string name="tool_param_limit_recipes">Límite de cantidad de resultados</string>
+
+    <string name="tool_desc_for_user_recipe_by_ingredient">Buscar recetas relacionadas por nombre de ingrediente (Por favor, usa nombres de ingredientes en inglés)</string>
+    <string name="tool_desc_recipe_by_ingredient">Buscar recetas que usen un ingrediente específico (Por favor, usa nombres de ingredientes en inglés)</string>
+    <string name="tool_param_ingredient_name">Nombre del ingrediente (usa inglés)</string>
+    <string name="tool_param_available_ingredients_fuzzy_item">Ingrediente disponible específico (usa inglés)</string>
+
+    <string name="tool_desc_for_user_fuzzy_search">Búsqueda aproximada de recetas. Encontrar recetas coincidentes basadas en descripción en lenguaje natural (Por favor, usa descripciones en inglés)</string>
+    <string name="tool_desc_fuzzy_search">Buscar recetas usando descripción en lenguaje natural, compatible con preferencias de ingredientes y cocina (Por favor, usa descripciones en inglés)</string>
+    <string name="tool_param_description_fuzzy">Descripción en lenguaje natural (ej. "Quiero pollo picante", usa inglés)</string>
+    <string name="tool_param_available_ingredients">Lista de ingredientes disponibles (usa inglés)</string>
+    <string name="tool_param_cuisine_preference">Preferencia de cocina (usa inglés)</string>
+    <string name="tool_param_max_cooking_time">Tiempo máximo de cocción (minutos)</string>
+
+    <string name="tool_desc_for_user_smart_recommendation">Recomendación inteligente de recetas. Recomendar recetas realizables basadas en ingredientes existentes (Por favor, usa nombres de ingredientes en inglés)</string>
+    <string name="tool_desc_smart_recommendation">Recomendar recetas apropiadas basadas en ingredientes existentes de manera inteligente (Por favor, usa nombres de ingredientes en inglés)</string>
+    <string name="tool_param_available_ingredients_smart">Lista de ingredientes existentes (usa inglés)</string>
+    <string name="tool_param_max_cooking_time_smart">Límite de tiempo máximo de cocción</string>
+    <string name="tool_param_cuisine_preference_smart">Preferencia de cocina (usa inglés)</string>
+
+    <string name="tool_desc_for_user_recipe_detail">Ver información detallada de la receta</string>
+    <string name="tool_desc_recipe_detail">Obtener detalles completos de la receta especificada</string>
+    <string name="tool_param_recipe_id">ID de la receta</string>
+
+    <string name="tool_desc_for_user_gfp">Mostrar receta y página de preparación</string>
+    <string name="tool_desc_gfp">Muestra la entrada a la página de preparación, permitiendo al usuario ver la receta que va a cocinar. Debe llamarse siempre que se genere una receta.</string>
+    <string name="tool_param_tittle_gfp">Nombre de la receta</string>
+    <string name="tool_param_prep_time_gfp">Tiempo de preparación estimado</string>
+    <string name="tool_param_cook_time_gfp">Tiempo de cocción estimado</string>
+    <string name="tool_param_complexity_gfp">Nivel de complejidad/dificultad de la receta, 0/1/2/3</string>
+    <string name="tool_param_ingredients_gfp">Lista de ingredientes necesarios</string>
+    <string name="tool_param_ingredients_item_gfp">Nombre específico del ingrediente</string>
+    <string name="tool_param_steps_gfp">Lista de pasos de cocción</string>
+    <string name="tool_param_steps_item_gfp">Paso específico, lo más detallado posible, sin restricciones de palabras o formato</string>
+
+    <string name="tool_desc_for_user_ingredient_detail">Ver información detallada del ingrediente</string>
+    <string name="tool_desc_ingredient_detail">Obtener detalles completos del ingrediente especificado</string>
+    <string name="tool_param_ingredient_id">ID del ingrediente</string>
+
+    <string name="tool_desc_for_user_weight">Obtén tu peso a través de OPPO Salud</string>
+    <string name="tool_desc_weight">Obtiene el peso del usuario a través de OPPO Salud</string>
+    <string name="tool_desc_for_user_strength">Obtén tus datos de entrenamiento de fuerza a través de OPPO Salud</string>
+    <string name="tool_desc_strength">Obtiene los datos de entrenamiento de fuerza del usuario a través de OPPO Salud</string>
+    <string name="tool_desc_for_user_sports">Obtén un resumen de tus registros de actividad física a través de OPPO Salud</string>
+    <string name="tool_desc_sports">## Obtiene un resumen de los registros de actividad física del usuario a través de OPPO Salud
+### Categorías de deportes
+
+| Nombre del deporte | Tipo (SportMode) | Nombre del deporte | Tipo (SportMode) | Nombre del deporte | Tipo (SportMode) |
+|-------------------|------------------|-------------------|------------------|-------------------|------------------|
+| Caminata al aire libre | 1 | Carrera de quema de grasa al aire libre | 17 | Curso de running (interior) | 43 |
+| Carrera al aire libre | 2 | Carrera de quema de grasa en interior | 18 | Curso de running (exterior) | 44 |
+| Ciclismo al aire libre | 3 | Caminata en interior | 19 | Prueba de condición física | 127 |
+| Natación en piscina | 7 | Cinta de correr | 21 | Parkour | 505 |
+| Carrera en interior | 10 | Maratón | 22 | Senderismo | 506 |
+| Carrera de resistencia al aire libre | 13 | Montañismo | 36 | Pasear al perro | 905 |
+| Carrera de resistencia en interior | 14 | Trail | 37 | Deporte personalizado al aire libre | 1001 |
+| Carrera ligera 5km al aire libre | 15 | Carrera detectada automáticamente | 40 | Deporte personalizado en interior | 1002 |
+| Carrera ligera 5km en interior | 16 | Caminata detectada automáticamente | 41 | Deporte acuático personalizado | 1003 |
+
+**Campos de datos devueltos**:
+Hora de inicio (segundos), hora de finalización (segundos), tipo de deporte, frecuencia cardíaca media (latidos/min), ritmo medio (s/km), ritmo óptimo (s/km), cadencia media (pasos/min), cadencia óptima (pasos/min), calorías totales (kcal), distancia total (metros), pasos totales, duración total (segundos), tipo de dispositivo (Watch/Band/WATCH2/BAND2/WATCH3/WATCH3PRO/BANDHSB/modelos de dispositivo, etc.)
+
+---
+
+### Categoría de fitness
+Definición: actividades distintas a las deportivas
+
+**Campos de datos devueltos**:
+Hora de inicio (segundos), hora de finalización (segundos), tipo de actividad, frecuencia cardíaca media (latidos/min), nombre del curso, número de finalizaciones del curso, calorías quemadas (kcal), duración del entrenamiento (segundos), tipo de dispositivo (Watch/Band/WATCH2/BAND2/WATCH3/WATCH3PRO/BANDHSB/modelos de dispositivo, etc.)</string>
+    <string name="tool_param_days">Obtiene los datos desde hace cuántos días hasta hoy,</string>
+
+    <string name="backend_ip">Dirección del backend</string>
+    <string name="input_backend_ip">Ingresa dirección del backend</string>
+
+    <string name="nav_home">Inicio</string>
+    <string name="nav_recipe">Recetas</string>
+    <string name="nav_community">Comunidad</string>
+    <string name="nav_about">Perfil</string>
+    <string name="home_search_hint">Buscar recetas, ingredientes, personas y publicaciones</string>
+    <string name="daily_recommendation">Recomendaciones de hoy</string>
+    <string name="take_photo_for_recipe">Foto a la comida</string>
+    <string name="my_health_info">Mi salud</string>
+    <string name="health_degree">Mi salud: %d</string>
+    <string name="cooking_degree">Valoración general: %d</string>
+    <string name="cooking_process">Progreso de cocción: %1$d/%2$d</string>
+    <string name="goto_chat">Chatear con CookAI</string>
+    <string name="display_name">Apodo</string>
+    <string name="display_id">ID: %s</string>
+    <string name="bio_description">Este usuario aún no ha escrito nada~</string>
+    <string name="following">Siguiendo</string>
+    <string name="fans">Seguidores</string>
+    <string name="likes">Me gusta</string>
+    <string name="my_collect">Mis favoritos</string>
+
+
+    <string name="login_title">Bienvenido de nuevo</string>
+    <string name="login_proceed">Inicia sesión para continuar</string>
+    <string name="login_fail">Error de inicio de sesión: %s</string>
+    <string name="login_success">Inicio de sesión exitoso</string>
+    <string name="login_auto_fail">Error de inicio de sesión automático, inicia sesión manualmente</string>
+    <string name="register_title">Bienvenido a CookAI</string>
+    <string name="register_proceed">Regístrate para continuar</string>
+    <string name="register_fail">Error de registro: %s</string>
+    <string name="register_success">Registro exitoso</string>
+
+    <string name="empty_account_warn">Ingresa tu cuenta</string>
+    <string name="empty_password_warn">Ingresa tu contraseña</string>
+    <string name="invalid_length_account_warn">La cuenta no puede tener más de 20 caracteres</string>
+    <string name="invalid_length_password_warn">La contraseña debe tener entre 6 y 20 caracteres</string>
+
+    <string name="back_to_last_activity">Volver</string>
+    <string name="self_proile">Información personal</string>
+    <string name="avatar">Avatar</string>
+    <string name="nickname">Apodo</string>
+    <string name="input_new_nickname">Ingresa nuevo apodo</string>
+    <string name="bio">Biografía</string>
+    <string name="input_new_bio">Ingresa nueva biografía</string>
+    <string name="phone_number">Teléfono</string>
+    <string name="modify_phone_number">Cambiar número de teléfono</string>
+    <string name="email">Correo electrónico</string>
+    <string name="modify_email">Cambiar correo electrónico</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="save_personal_info">Guardar</string>
+    <string name="click_and_modify_avatar">Toca para cambiar avatar</string>
+
+    <string name="ingredients_list">Lista de ingredientes</string>
+    <string name="cooking_steps">Pasos de cocción</string>
+    <string name="start_cooking">Comenzar</string>
+    <string name="preparation_time">Tiempo de preparación</string>
+    <string name="cooking_time">Tiempo de cocción</string>
+    <string name="skill_level">Dificultad</string>
+    <string name="preparation_image_view">Foto tomada con \'Foto a la comida\'</string>
+    <string name="next_step">Siguiente</string>
+    <string name="prev_step">Anterior</string>
+
+    <string name="prompt_for_image_extraction">¿Qué hay en esta imagen?</string>
+    <string name="prompt_for_go_for_preparation">Genera una receta y usa go_for_preparation para mostrar la pantalla de preparación. No consultes más. Si necesito algo más, te lo diré.</string>
+
+    <string name="camera_required">Se requiere permiso de cámara</string>
+    <string name="camera_init_fail">Error al iniciar cámara: %s</string>
+    <string name="camera_capturing">Tomando foto…</string>
+    <string name="camera_fail">Error al tomar foto: %s</string>
+    <string name="camera_analyzing">Foto guardada, analizando…</string>
+    <string name="camera_analyzing_fail">Error de análisis: %s</string>
+
+    <string name="login">Iniciar sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="account">Cuenta (apodo/correo/teléfono)</string>
+    <string name="password">Contraseña</string>
+    <string name="password_input_check">Confirma tu contraseña</string>
+    <string name="inconsistent_password_warn">Las contraseñas no coinciden</string>
+
+    <string name="go_for_preparation">Preparar</string>
+
+    <string name="accessibility_spoken_by">%1$s dijo: %2$s</string>
+    <string name="accessibility_photo_interpreter">Esta imagen representa: %s</string>
+    <string name="accessibility_stream_enabled">Interruptor para controlar la salida de streaming, actualmente activado</string>
+    <string name="accessibility_stream_disabled">Interruptor para controlar la salida de streaming, actualmente desactivado</string>
+    <string name="accessibility_recheck_enabled">Interruptor para controlar la advertencia de verificación, actualmente deshabilitado</string>
+    <string name="accessibility_recheck_disabled">Interruptor para controlar la advertencia de verificación, actualmente habilitado</string>
+    <string name="accessibility_unfold_tool">Herramienta ejecutada, pulse dos veces para expandir</string>
+    <string name="accessibility_fold_tool">Herramienta ejecutada, %s, pulse dos veces para ocultar</string>
+    <string name="accessibility_stepped">Creando %1$s, paso %2$d de %3$d, %4$s</string>
+    <string name="accessibility_profile_entrance">Toque dos veces para acceder a la página de edición de perfil. El apodo actual es %1$s y la firma personal es %2$s</string>
+    <string name="accessibility_profile_entrance_fallback">Toque dos veces para acceder a la página de edición de perfil</string>
+    <string name="accessibility_heytap_enabled">Interruptor para habilitar los servicios relacionados con OPPO Health, actualmente habilitado</string>
+    <string name="accessibility_heytap_disabled">Interruptor para habilitar los servicios relacionados con OPPO Health, actualmente deshabilitado</string>
+    <string name="accessibility_heytap_uninstalled">OPPO Health no está instalado</string>
+    <string name="accessibility_heytap_installed">OPPO Health está instalado correctamente</string>
+    <string name="accessibility_heytap_permitted">OPPO Health está autorizado, toca dos veces para revocar la autorización</string>
+    <string name="accessibility_heytap_forbidden">OPPO Health no está autorizado, toca dos veces para ir a la página de autorización</string>
+
+    <string name="title_stepped">%1$s (%2$d/%3$d)</string>
+    <string name="error_internet">Lo sentimos, se produjo un error de red.</string>
+    <string name="take_photo">Tomar foto</string>
+
+    <string name="ai_warn">Respuesta generada por IA, solo como referencia.</string>
+
+    <string name="proceed">Continuar</string>
+    <string name="heytap_install_health">Instalar OPPO Health</string>
+    <string name="heytap_install_health_message">Serás redirigido a la página de descarga. ¿Continuar?</string>
+    <string name="heytap_install_success">OPPO Health se ha instalado correctamente</string>
+    <string name="heytap_permission">Solicitar permiso</string>
+    <string name="heytap_permission_message">Serás redirigido a OPPO Health para solicitar permisos. ¿Continuar?</string>
+    <string name="heytap_permission_allowed">Permiso concedido</string>
+    <string name="heytap_permission_error_logout">La sesión ha caducado. Inicia sesión en OPPO Health nuevamente</string>
+    <string name="heytap_permission_error_cancelled">Permiso denegado por el usuario. Toca para reintentar</string>
+    <string name="heytap_permission_error">Error del sistema. Inténtalo de nuevo más tarde</string>
+    <string name="heytap_revoke_permission">Revocar permiso</string>
+    <string name="heytap_revoke_permission_success">Permiso revocado</string>
+    <string name="heytap_revoke_permission_error">Error al revocar el permiso</string>
+    <string name="heytap_revoke_permission_message">Estás a punto de revocar los permisos de OPPO Health. ¿Continuar?</string>
+
+    <string name="enable_heytap">Activar el servicio OPPO Health</string>
+    <string name="installed_heytap">OPPO Health instalado</string>
+    <string name="install_heytap_hint">Si no está instalado, toca aquí para ir a la página de instalación</string>
+    <string name="permission_heytap">OPPO Health autorizado</string>
+    <string name="permission_heytap_hint">Toca para autorizar o revocar permisos</string>
+    <string name="upload_avatar_success">Avatar subido correctamente</string>
+    <string name="upload_avatar_error">Error al subir el avatar, inténtelo de nuevo más tarde</string>
+    <string name="account_login_failed_data_empty">Inicio de sesión fallido: los datos están vacíos</string>
+    <string name="account_login_failed">Inicio de sesión fallido</string>
+    <string name="account_network_request_failed">Solicitud de red fallida: %s</string>
+    <string name="account_network_connection_failed">Conexión de red fallida</string>
+    <string name="account_auto_login_fail">No hay información de inicio de sesión guardada</string>
+    <string name="account_register_failed_data_empty">Registro fallido: los datos están vacíos</string>
+    <string name="account_register_failed">Registro fallido</string>
+    <string name="account_get_user_info_failed">Error al obtener la información del usuario</string>
+    <string name="account_update_user_info_failed">Error al actualizar la información del usuario</string>
+    <string name="account_upload_avatar_failed">Error al subir el avatar</string>
+    <string name="account_change_password_failed">Error al cambiar la contraseña</string>
+    <string name="account_refresh_token_empty">Su sesión ha expirado, por favor inicie sesión nuevamente</string>
+    <string name="account_token_refresh_failed">Error al renovar su estado de sesión, intente iniciar sesión manualmente</string>
+    <string name="account_unknown_error">Error desconocido</string>
+    <string name="current_camera">Interfaz actual de la cámara</string>
+</resources>

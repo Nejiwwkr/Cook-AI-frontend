@@ -1,0 +1,341 @@
+<resources>
+    <string name="app_name">مساعد الطعم اللذيذ</string>
+    <string name="default_assist_name">مساعد الطعم اللذيذ</string>
+    <string name="settings">الإعدادات</string>
+    <string name="user_name">اسمك</string>
+    <string name="user_name_hint">أدخل لقبك</string>
+    <string name="save_setting">حفظ الإعدادات</string>
+    <string name="main_input_hint">أدخل رسالة...</string>
+    <string name="main_send">إرسال</string>
+    <string name="language">اللغة</string>
+    <string name="default_user_name">أنت</string>
+    <string name="main_sending">جاري الإرسال</string>
+    <string name="api_key_required">مطلوب مفتاح API</string>
+    <string name="api_key">مفتاح API</string>
+    <string name="api_key_hint">أدخل مفتاح DeepSeek API الخاص بك</string>
+    <string name="enable_stream">تمكين الإخراج التدفقي</string>
+    <string name="stream_delay">تأخير رسوميات الإخراج التدفقي</string>
+    <string name="stream_delay_hint">الإخراج التدفقي له زمن انتقال منخفض؛ التأخير الرسومي يمكن أن يجعل القراءة أكثر راحة.</string>
+    <plurals name="select_delete">
+        <item quantity="zero">تم التحديد: %d عنصر</item>
+        <item quantity="one">تم التحديد: %d عنصر</item>
+        <item quantity="two">تم التحديد: عنصران</item>
+        <item quantity="few">تم التحديد: %d عناصر</item>
+        <item quantity="many">تم التحديد: %d عنصرًا</item>
+        <item quantity="other">تم التحديد: %d عنصر</item>
+    </plurals>
+    <plurals name="dialog_count">
+        <item quantity="zero">%d رسالة</item>
+        <item quantity="one">%d رسالة</item>
+        <item quantity="two">رسالتان</item>
+        <item quantity="few">%d رسائل</item>
+        <item quantity="many">%d رسالة</item>
+        <item quantity="other">%d رسالة</item>
+    </plurals>
+    <string name="input_title">أدخل عنوان المحادثة</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="history">السجل</string>
+    <string name="save_dialog">حفظ المحادثة</string>
+    <string name="new_dialog">محادثة جديدة</string>
+    <string name="more_settings">إعدادات إضافية</string>
+    <string name="clear_dialog">مسح المحادثة الحالية</string>
+    <string name="copy">نسخ</string>
+    <string name="edit">تعديل</string>
+    <string name="save_success">تم حفظ المحادثة</string>
+    <string name="save_fail">فشل الحفظ: %s</string>
+    <string name="save">حفظ</string>
+    <string name="save_and_new">حفظ وإنشاء جديدة</string>
+    <string name="non_save_and_new">جديدة دون حفظ</string>
+    <string name="new_success">تم إنشاء محادثة جديدة</string>
+    <string name="save_and_new_success">تم الحفظ وإنشاء محادثة جديدة</string>
+    <string name="unsaved_check">المحادثة الحالية غير محفوظة. هل تريد الحفظ أولاً؟</string>
+    <string name="unnamed_dialog">محادثة بدون اسم</string>
+    <string name="select_to_delete_first">الرجاء تحديد محادثة/محادثات للحذف أولاً</string>
+    <string name="delete_dialog">حذف المحادثة</string>
+    <string name="delete_success">تم حذف المحادثة/المحادثات المحددة</string>
+    <string name="select_delete_check">حذف %d محادثة محددة؟</string>
+    <string name="non_save">لا تحفظ</string>
+    <string name="load_fail">فشل تحميل %s</string>
+    <string name="disable_alert">تعطيل تنبيه الفحص</string>
+
+    <string name="tool_unknown_call">استدعاء أداة غير معروف: %s</string>
+    <string name="tool_error_call">خطأ في تنفيذ الأداة: %s</string>
+    <string name="tool_success_current_time">الوقت الحالي هو: %s</string>
+    <string name="tool_success_toast_showed">تم عرض الإشعار: %s</string>
+    <string name="tool_success_alertdialog_selected">المستخدم اختار: %s</string>
+    <string name="tool_success_random">تم توليد رقم عشوائي: %s</string>
+    <string name="tool_success_battery">بطارية الهاتف الحالية: %s</string>
+    <string name="tool_success_brightness">تم ضبط سطوع التطبيق إلى: %.2f</string>
+    <string name="tool_error_brightness">تعذر الحصول على معلمات النافذة</string>
+    <string name="tool_error_empty_search">لم يتم العثور على نتائج ذات صلة. يرجى تجربة كلمة مفتاحية أخرى.</string>
+    <string name="tool_success_search">تم العثور على %1$d نتيجة بحث:\n\n%2$s</string>
+    <string name="tool_success_search_internal">العنوان: %1$s الرابط: %2$s الوصف: %3$s</string>
+    <string name="tool_desc_for_user_time">الحصول على التاريخ والوقت الحاليين</string>
+    <string name="tool_desc_for_user_toast">عرض رسالة إشعار على الشاشة</string>
+    <string name="tool_desc_for_user_alert">عرض مربع حوار تنبيه مع خيارات على الشاشة</string>
+    <string name="tool_desc_for_user_random">توليد رقم عشوائي</string>
+    <string name="tool_result">نتيجة استدعاء الأداة</string>
+
+    <string name="tool_desc_time">الحصول على التاريخ والوقت الحاليين</string>
+
+    <string name="tool_desc_toast">عرض رسالة إشعار على الشاشة</string>
+    <string name="tool_param_toast">الرسالة المعروضة</string>
+    <string name="tool_param_length_toast">مدة العرض</string>
+
+    <string name="tool_desc_alert">عرض مربع حوار تنبيه مع خيارات على الشاشة</string>
+    <string name="tool_param_title_alert">عنوان مربع حوار التنبيه</string>
+    <string name="tool_param_message_alert">رسالة مربع حوار التنبيه</string>
+    <string name="tool_param_positive_alert">نص زر الموافقة/التأكيد</string>
+    <string name="tool_param_negative_alert">نص زر الرفض/الإلغاء</string>
+    <string name="tool_param_neutral_alert">نص الزر المحايد</string>
+
+    <string name="tool_desc_random">توليد رقم عشوائي</string>
+    <string name="tool_param_min_random">القيمة الدنيا للرقم العشوائي</string>
+    <string name="tool_param_max_random">القيمة القصوى للرقم العشوائي</string>
+    <string name="tool_param_count_random">عدد القيم العشوائية، الافتراضي هو 1</string>
+    <string name="tool_param_kind_random">نوع القيم العشوائية، الافتراضي هو double</string>
+
+    <string name="theme">السمة</string>
+    <string name="theme_light">الوضع الفاتح</string>
+    <string name="theme_night">الوضع الداكن</string>
+    <string name="theme_default">اتباع النظام</string>
+
+    <string name="modify_content">تعديل المحتوى</string>
+    <string name="modify_success">تم التعديل بنجاح</string>
+    <string name="undo_success">تم التراجع بنجاح</string>
+    <string name="modify_info">تم تغيير "%1$s" إلى "%2$s"</string>
+    <string name="undo_info">تم التراجع عن "%s"</string>
+    <string name="delete_info">تم حذف "%s"</string>
+    <string name="input_modify_hint">أدخل المحتوى المعدل</string>
+
+    <string name="tool_desc_for_user_search_ingredients">البحث عن المكونات بالاسم، الفئة، النكهة، القوام، إلخ. (يرجى استخدام الكلمات المفتاحية الإنجليزية للبحث)</string>
+    <string name="tool_desc_search_ingredients">البحث في قاعدة بيانات المكونات باستخدام عوامل تصفية متنوعة (يرجى استخدام الكلمات المفتاحية الإنجليزية للبحث)</string>
+    <string name="tool_param_name_ingredients">اسم المكون (مطابقة تقريبية، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_category_ingredients">فئة المكون (مثل: خضار، لحم، فاكهة، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_flavor_ingredients">ملف النكهة (مثل: حلو، مالح، حامض، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_texture_ingredients">القوام (مثل: مقرمش، طري، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_seasonality_ingredients">الموسمية (مثل: ربيع، صيف، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_tags_ingredients">العلامات (افصل بين العلامات المتعددة بفواصل، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_limit_ingredients">الحد الأقصى لعدد النتائج المرجعة</string>
+
+    <string name="tool_desc_for_user_search_recipes">البحث عن وصفات بالعنوان، المطبخ، الصعوبة، الوقت، إلخ. (يرجى استخدام الكلمات المفتاحية الإنجليزية للبحث)</string>
+    <string name="tool_desc_search_recipes">البحث في قاعدة بيانات الوصفات باستخدام عوامل تصفية متنوعة (يرجى استخدام الكلمات المفتاحية الإنجليزية للبحث)</string>
+    <string name="tool_param_title_recipes">عنوان الوصفة (مطابقة تقريبية، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_cuisine_recipes">نوع المطبخ (مثل: صيني، غربي، ياباني، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_difficulty_recipes">صعوبة الطهي (مثل: سهل، متوسط، صعب، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_max_time_recipes">أقصى وقت للطهي (دقائق)</string>
+    <string name="tool_param_limit_recipes">الحد الأقصى لعدد النتائج المرجعة</string>
+
+    <string name="tool_desc_for_user_recipe_by_ingredient">العثور على وصفات متعلقة باسم مكون محدد (يرجى استخدام اسم المكون بالإنجليزية)</string>
+    <string name="tool_desc_recipe_by_ingredient">العثور على وصفات تستخدم مكونًا محددًا (يرجى استخدام اسم المكون بالإنجليزية)</string>
+    <string name="tool_param_ingredient_name">اسم المكون (يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_available_ingredients_fuzzy_item">عناصر المكونات المتاحة (يرجى استخدام الإنجليزية)</string>
+
+    <string name="tool_desc_for_user_fuzzy_search">بحث تقريبي عن وصفات باستخدام وصف اللغة الطبيعية (يرجى الوصف بالإنجليزية)</string>
+    <string name="tool_desc_fuzzy_search">البحث عن وصفات باستخدام وصف اللغة الطبيعية، يدعم تفضيلات المكونات والمطابخ (يرجى الوصف بالإنجليزية)</string>
+    <string name="tool_param_description_fuzzy">وصف اللغة الطبيعية (مثال: "أريد دجاج حار"، يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_available_ingredients">قائمة المكونات المتاحة (يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_cuisine_preference">تفضيل المطبخ (يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_max_cooking_time">أقصى وقت للطهي (دقائق)</string>
+
+    <string name="tool_desc_for_user_smart_recommendation">توصية ذكية للوصفات بناءً على المكونات المتاحة (يرجى استخدام أسماء المكونات بالإنجليزية)</string>
+    <string name="tool_desc_smart_recommendation">التوصية بوصفات مناسبة بشكل ذكي بناءً على المكونات المتاحة (يرجى استخدام أسماء المكونات بالإنجليزية)</string>
+    <string name="tool_param_available_ingredients_smart">قائمة المكونات المتاحة (يرجى استخدام الإنجليزية)</string>
+    <string name="tool_param_max_cooking_time_smart">الحد الأقصى لوقت الطهي</string>
+    <string name="tool_param_cuisine_preference_smart">تفضيل المطبخ (يرجى استخدام الإنجليزية)</string>
+
+    <string name="tool_desc_for_user_recipe_detail">عرض المعلومات التفصيلية للوصفة</string>
+    <string name="tool_desc_recipe_detail">الحصول على تفاصيل كاملة لوصفة محددة</string>
+    <string name="tool_param_recipe_id">معرف الوصفة</string>
+
+    <string name="tool_desc_for_user_gfp">عرض الوصفة وصفحة التحضير</string>
+    <string name="tool_desc_gfp">عرض مدخل صفحة التحضير، مما يسمح للمستخدم برؤية الوصفة المراد إعدادها. يجب استدعاؤها كلما تم إنشاء وصفة.</string>
+    <string name="tool_param_tittle_gfp">اسم الوصفة</string>
+    <string name="tool_param_prep_time_gfp">وقت التحضير المقدر</string>
+    <string name="tool_param_cook_time_gfp">وقت الطهي المقدر</string>
+    <string name="tool_param_complexity_gfp">مستوى تعقيد/صعوبة الوصفة، 0/1/2/3</string>
+    <string name="tool_param_ingredients_gfp">قائمة المكونات المطلوبة</string>
+    <string name="tool_param_ingredients_item_gfp">اسم المكون المحدد</string>
+    <string name="tool_param_steps_gfp">قائمة خطوات الطهي</string>
+    <string name="tool_param_steps_item_gfp">خطوة محددة، مفصلة قدر الإمكان، بدون قيود على الكلمات أو التنسيق</string>
+
+    <string name="tool_desc_for_user_ingredient_detail">عرض المعلومات التفصيلية للمكون</string>
+    <string name="tool_desc_ingredient_detail">الحصول على تفاصيل كاملة لمكون محدد</string>
+    <string name="tool_param_ingredient_id">معرف المكون</string>
+
+    <string name="tool_desc_for_user_weight">الحصول على وزنك عبر OPPO Health</string>
+    <string name="tool_desc_weight">الحصول على وزن المستخدم عبر OPPO Health</string>
+    <string name="tool_desc_for_user_strength">الحصول على بيانات تمارين القوة الخاصة بك عبر OPPO Health</string>
+    <string name="tool_desc_strength">الحصول على بيانات تمارين القوة للمستخدم عبر OPPO Health</string>
+    <string name="tool_desc_for_user_sports">الحصول على بيانات ملخص النشاطات الرياضية الخاصة بك عبر OPPO Health</string>
+    <string name="tool_desc_sports">## الحصول على بيانات ملخص النشاطات الرياضية للمستخدم عبر OPPO Health
+### فئة الرياضة
+
+| اسم الرياضة | نوع الرياضة (SportMode) | اسم الرياضة | نوع الرياضة (SportMode) | اسم الرياضة | نوع الرياضة (SportMode) |
+|------------------|---------------------|------------------|---------------------|------------------|---------------------|
+| المشي في الهواء الطلق | 1 | الجري لحرق الدهون في الهواء الطلق | 17 | دورة الجري (داخلي) | 43 |
+| الجري في الهواء الطلق | 2 | الجري لحرق الدهون في الداخل | 18 | دورة الجري (خارجي) | 44 |
+| ركوب الدراجات في الهواء الطلق | 3 | المشي في الداخل | 19 | اختبار اللياقة البدنية | 127 |
+| السباحة في المسبح | 7 | جهاز الجري | 21 | الباركور | 505 |
+| الجري في الداخل | 10 | الماراثون | 22 | المشي لمسافات طويلة | 506 |
+| الجري اللياقي في الهواء الطلق | 13 | تسلق الجبال | 36 | تمشية الكلب | 905 |
+| الجري اللياقي في الداخل | 14 | الجري على الطرق الوعرة | 37 | رياضة خارجية مخصصة | 1001 |
+| جري 5 كم سهل في الهواء الطلق | 15 | التعرف التلقائي على الجري | 40 | رياضة داخلية مخصصة | 1002 |
+| جري 5 كم سهل في الداخل | 16 | التعرف التلقائي على المشي | 41 | رياضة مائية مخصصة | 1003 |
+
+**حقول البيانات المرجعة**:
+وقت البدء (ثانية)، وقت الانتهاء (ثانية)، نوع الرياضة، متوسط معدل ضربات القلب (count/min)، متوسط الوتيرة (s/km)، أفضل وتيرة (s/km)، متوسط وتيرة الخطوات (step/min)، أفضل وتيرة خطوات (step/min)، إجمالي السعرات الحرارية، إجمالي المسافة (متر)، إجمالي الخطوات، إجمالي المدة (ثانية)، نوع الجهاز (Watch/Band/WATCH2/BAND2/WATCH3/WATHC3PRO/BANDHSB/ وغيرها من الطرز)
+
+---
+
+### فئة التمارين الرياضية
+تعريف: جميع التمارين الأخرى بخلاف فئة الرياضة
+
+**حقول البيانات المرجعة**:
+وقت البدء (ثانية)، وقت الانتهاء (ثانية)، نوع التمرين، متوسط معدل ضربات القلب (count/min)، اسم الدرس، عدد مرات إكمال الدرس، السعرات الحرارية المستهلكة في التمرين (سعرة)، مدة التمرين (ثانية)، نوع الجهاز (Watch/Band/WATCH2/BAND2/WATCH3/WATHC3PRO/BANDHSB/ وغيرها من الطرز)
+</string>
+    <string name="tool_param_days">الحصول على البيانات من الأيام السابقة حتى الآن،</string>
+
+    <string name="backend_ip">عنوان الخادم الخلفي</string>
+    <string name="input_backend_ip">أدخل عنوان الخادم الخلفي</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_recipe">وصفات</string>
+    <string name="nav_community">المجتمع</string>
+    <string name="nav_about">أنا</string>
+    <string name="home_search_hint">ابحث عن وصفات، مكونات، أشخاص ومنشورات</string>
+    <string name="daily_recommendation">توصيات اليوم</string>
+    <string name="take_photo_for_recipe">التعليمات عبر الكاميرا</string>
+    <string name="my_health_info">صحتي</string>
+    <string name="health_degree">صحتي: %d</string>
+    <string name="cooking_degree">التقييم العام: %d</string>
+    <string name="cooking_process">تقدم الطهي: %1$d/%2$d</string>
+    <string name="goto_chat">الدردشة مع CookAI</string>
+    <string name="display_name">الاسم المستعار</string>
+    <string name="display_id">المعرف: %s</string>
+    <string name="bio_description">هذا المستخدم لم يكتب أي شيء بعد~</string>
+    <string name="following">يتابع</string>
+    <string name="fans">المتابعون</string>
+    <string name="likes">الإعجابات</string>
+    <string name="my_collect">المفضلة</string>
+
+
+    <string name="login_title">مرحبًا بعودتك</string>
+    <string name="login_proceed">سجّل الدخول للمتابعة</string>
+    <string name="login_fail">فشل تسجيل الدخول: %s</string>
+    <string name="login_success">تم تسجيل الدخول بنجاح</string>
+    <string name="login_auto_fail">فشل تسجيل الدخول التلقائي، يرجى تسجيل الدخول يدويًا</string>
+    <string name="register_title">مرحبًا بك في CookAI</string>
+    <string name="register_proceed">أنشئ حسابًا للمتابعة</string>
+    <string name="register_fail">فشل إنشاء الحساب: %s</string>
+    <string name="register_success">تم إنشاء الحساب بنجاح</string>
+
+    <string name="empty_account_warn">الرجاء إدخال اسم المستخدم</string>
+    <string name="empty_password_warn">الرجاء إدخال كلمة المرور</string>
+    <string name="invalid_length_account_warn">يجب ألا يزيد اسم المستخدم عن 20 حرفًا</string>
+    <string name="invalid_length_password_warn">يجب أن تكون كلمة المرور بين 6 و 20 حرفًا</string>
+    <string name="back_to_last_activity">العودة إلى الصفحة السابقة</string>
+    <string name="self_proile">الملف الشخصي</string>
+    <string name="avatar">الصورة الرمزية</string>
+    <string name="nickname">الاسم المستعار</string>
+    <string name="input_new_nickname">أدخل الاسم المستعار الجديد</string>
+    <string name="bio">التوقيع الشخصي</string>
+    <string name="input_new_bio">أدخل التوقيع الشخصي الجديد</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="modify_phone_number">تعديل رقم هاتفك</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="modify_email">تعديل بريدك الإلكتروني</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="save_personal_info">حفظ المعلومات</string>
+    <string name="click_and_modify_avatar">انقر لتعديل الصورة الرمزية</string>
+    <string name="ingredients_list">قائمة المكونات</string>
+    <string name="cooking_steps">خطوات الطهي</string>
+    <string name="start_cooking">ابدأ الطهي</string>
+    <string name="preparation_time">وقت التحضير</string>
+    <string name="cooking_time">وقت الطهي</string>
+    <string name="skill_level">مستوى الصعوبة</string>
+    <string name="preparation_image_view">الصورة التي التقطتها للطبق</string>
+    <string name="next_step">الخطوة السابقة</string>
+    <string name="prev_step">الخطوة التالية</string>
+
+    <string name="prompt_for_image_extraction">ما الذي يظهر في هذه الصورة؟</string>
+    <string name="prompt_for_go_for_preparation">يرجى إنشاء وصفة لي فورًا وعرضها في واجهة التحضير. لا حاجة للنقاش، ممنوع السؤال مرة أخرى. إذا كان لدي أي طلبات إضافية سأخبرك بها، لا توجد طلبات إضافية حاليًا</string>
+
+    <string name="camera_required">يجب منح إذن الكاميرا لاستخدام هذه الميزة</string>
+    <string name="camera_init_fail">فشل تشغيل الكاميرا: %s</string>
+    <string name="camera_capturing">جاري التقاط الصورة…</string>
+    <string name="camera_fail">فشل التقاط الصورة: %s</string>
+    <string name="camera_analyzing">تم حفظ الصورة، جاري تحليلها…</string>
+    <string name="camera_analyzing_fail">فشل التحليل: %s</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="register">إنشاء حساب</string>
+    <string name="account">اسم المستخدم (الاسم المستعار/البريد الإلكتروني/رقم الهاتف)</string>
+    <string name="password">كلمة المرور</string>
+    <string name="password_input_check">الرجاء إدخال كلمة المرور مرة أخرى</string>
+    <string name="inconsistent_password_warn">كلمتا المرور غير متطابقتين، يرجى إعادة الإدخال</string>
+
+    <string name="go_for_preparation">انقر لبدء التحضير</string>
+
+    <string name="accessibility_spoken_by">%1$s يقول: %2$s</string>
+    <string name="accessibility_photo_interpreter">تصف هذه الصورة: %s</string>
+    <string name="accessibility_stream_enabled">مفتاح التحكم في الإخراج المتدفق، الحالة الحالية: ممكّن</string>
+    <string name="accessibility_stream_disabled">مفتاح التحكم في الإخراج المتدفق، الحالة الحالية: معطّل</string>
+    <string name="accessibility_recheck_enabled">مفتاح التحكم في تحذير إعادة الفحص، الحالة الحالية: معطّل</string>
+    <string name="accessibility_recheck_disabled">مفتاح التحكم في تحذير إعادة الفحص، الحالة الحالية: ممكّن</string>
+    <string name="accessibility_unfold_tool">اكتمل تنفيذ الأداة، انقر مرتين للتوسيع</string>
+    <string name="accessibility_fold_tool">اكتمل تنفيذ الأداة، %s، انقر مرتين للإخفاء</string>
+    <string name="accessibility_stepped">جاري إنشاء %1$s، الخطوة %2$d من %3$d، %4$s</string>
+    <string name="accessibility_profile_entrance">انقر مرتين للدخول إلى صفحة تحرير الملف الشخصي، الاسم الحالي هو %1$s، التوقيع الشخصي هو %2$s</string>
+    <string name="accessibility_profile_entrance_fallback">انقر مرتين للدخول إلى صفحة تحرير الملف الشخصي</string>
+    <string name="accessibility_heytap_enabled">مفتاح تمكين خدمات OPPO Health ذات الصلة، ممكّن حالياً</string>
+    <string name="accessibility_heytap_disabled">مفتاح تمكين خدمات OPPO Health ذات الصلة، غير ممكّن حالياً</string>
+    <string name="accessibility_heytap_uninstalled">لم يتم تثبيت OPPO Health</string>
+    <string name="accessibility_heytap_installed">تم تثبيت OPPO Health بنجاح</string>
+    <string name="accessibility_heytap_permitted">تم منح الإذن لتطبيق OPPO Health، اضغط مرتين لإلغاء الإذن</string>
+    <string name="accessibility_heytap_forbidden">لم يتم منح الإذن لتطبيق OPPO Health، اضغط مرتين للانتقال إلى صفحة الإذن</string>
+
+    <string name="title_stepped">%1$s (%2$d/%3$d)</string>
+    <string name="error_internet">عذرًا، حدث خطأ في الشبكة.</string>
+    <string name="take_photo">التقاط صورة</string>
+
+    <string name="ai_warn">تم إنشاء الرد بواسطة الذكاء الاصطناعي، للرجوع إليه فقط</string>
+
+    <string name="proceed">متابعة</string>
+    <string name="heytap_install_health">تثبيت OPPO Health</string>
+    <string name="heytap_install_health_message">سيتم توجيهك إلى صفحة التنزيل. هل تريد المتابعة؟</string>
+    <string name="heytap_install_success">تم تثبيت OPPO Health بنجاح</string>
+    <string name="heytap_permission">طلب الإذن</string>
+    <string name="heytap_permission_message">سيتم توجيهك إلى OPPO Health لطلب الأذونات. هل تريد المتابعة؟</string>
+    <string name="heytap_permission_allowed">تم منح الإذن</string>
+    <string name="heytap_permission_error_logout">انتهت صلاحية جلسة تسجيل الدخول. يرجى تسجيل الدخول إلى OPPO Health مرة أخرى</string>
+    <string name="heytap_permission_error_cancelled">تم رفض الإذن من قبل المستخدم. انقر للمحاولة مرة أخرى</string>
+    <string name="heytap_permission_error">خطأ في النظام. يرجى المحاولة لاحقاً</string>
+    <string name="heytap_revoke_permission">إلغاء الإذن</string>
+    <string name="heytap_revoke_permission_success">تم إلغاء الإذن</string>
+    <string name="heytap_revoke_permission_error">فشل في إلغاء الإذن</string>
+    <string name="heytap_revoke_permission_message">أنت على وشك إلغاء أذونات OPPO Health. هل تريد المتابعة؟</string>
+
+    <string name="enable_heytap">تمكين خدمة OPPO Health</string>
+    <string name="installed_heytap">تم تثبيت OPPO Health</string>
+    <string name="install_heytap_hint">إذا لم يكن مثبتاً، انقر هنا للانتقال إلى صفحة التثبيت</string>
+    <string name="permission_heytap">تم تفويض OPPO Health</string>
+    <string name="permission_heytap_hint">انقر لتفويض الأذونات أو إلغائها</string>
+    <string name="upload_avatar_success">تم رفع الصورة الرمزية بنجاح</string>
+    <string name="upload_avatar_error">فشل رفع الصورة الرمزية، يرجى المحاولة لاحقًا</string>
+    <string name="account_login_failed_data_empty">فشل تسجيل الدخول: البيانات فارغة</string>
+    <string name="account_login_failed">فشل تسجيل الدخول</string>
+    <string name="account_network_request_failed">فشل طلب الشبكة: %s</string>
+    <string name="account_network_connection_failed">فشل الاتصال بالشبكة</string>
+    <string name="account_auto_login_fail">لا توجد معلومات تسجيل دخول محفوظة</string>
+    <string name="account_register_failed_data_empty">فشل التسجيل: البيانات فارغة</string>
+    <string name="account_register_failed">فشل التسجيل</string>
+    <string name="account_get_user_info_failed">فشل جلب معلومات المستخدم</string>
+    <string name="account_update_user_info_failed">فشل تحديث معلومات المستخدم</string>
+    <string name="account_upload_avatar_failed">فشل رفع الصورة الرمزية</string>
+    <string name="account_change_password_failed">فشل تغيير كلمة المرور</string>
+    <string name="account_refresh_token_empty">لقد انتهت صلاحية تسجيل دخولك، يرجى تسجيل الدخول مرة أخرى</string>
+    <string name="account_token_refresh_failed">فشل تجديد حالة تسجيل دخولك، يرجى محاولة تسجيل الدخول يدويًا</string>
+    <string name="account_unknown_error">خطأ غير معروف</string>
+    <string name="current_camera">واجهة الكاميرا الحالية</string>
+</resources>

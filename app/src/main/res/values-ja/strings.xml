@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">食光助手</string>
+    <string name="default_assist_name">食光助手</string>
+    <string name="settings">設定</string>
+    <string name="user_name">あなたの名前</string>
+    <string name="user_name_hint">ニックネームを入力</string>
+    <string name="save_setting">設定を保存</string>
+    <string name="main_input_hint">メッセージを入力…</string>
+    <string name="main_send">送信</string>
+    <string name="main_sending">送信中…</string>
+    <string name="language">言語</string>
+    <string name="default_user_name">あなた</string>
+    <string name="api_key_required">APIキーが必要です</string>
+    <string name="api_key">APIキー</string>
+    <string name="api_key_hint">DeepSeek APIキーを入力</string>
+    <string name="enable_stream">ストリーミング出力を有効にする</string>
+    <string name="stream_delay">ストリーミング出力アニメーション遅延</string>
+    <string name="stream_delay_hint">ストリーミング出力の遅延は低く、アニメーションの遅延により読みやすさが向上します。</string>
+    <plurals name="select_delete">
+        <item quantity="other">選択済み: %d件</item>
+    </plurals>
+    <plurals name="dialog_count">
+        <item quantity="other">%d 件のメッセージ</item>
+    </plurals>
+    <string name="input_title">会話タイトルを入力</string>
+    <string name="delete">削除</string>
+    <string name="cancel">キャンセル</string>
+    <string name="history">履歴</string>
+    <string name="save_dialog">会話を保存</string>
+    <string name="new_dialog">新規会話</string>
+    <string name="more_settings">その他の設定</string>
+    <string name="clear_dialog">現在の会話をクリア</string>
+    <string name="copy">コピー</string>
+    <string name="edit">編集</string>
+    <string name="save_success">会話を保存しました</string>
+    <string name="save_fail">保存に失敗しました：%s</string>
+    <string name="save">保存</string>
+    <string name="save_and_new">保存して新規作成</string>
+    <string name="non_save_and_new">保存せずに新規作成</string>
+    <string name="new_success">新しい会話を作成しました</string>
+    <string name="save_and_new_success">保存して新しい会話を作成しました</string>
+    <string name="unsaved_check">現在の会話は保存されていません。保存しますか？</string>
+    <string name="unnamed_dialog">名前なし会話</string>
+    <string name="select_to_delete_first">削除する会話を選択してください</string>
+    <string name="delete_dialog">会話を削除</string>
+    <string name="delete_success">選択した会話を削除しました</string>
+    <string name="select_delete_check">選択した %d 件の会話を削除しますか？</string>
+    <string name="non_save">保存しない</string>
+    <string name="load_fail">%sの読み込みに失敗しました</string>
+    <string name="disable_alert">確認警告を無効にする</string>
+
+    <string name="tool_unknown_call">不明なツール呼び出し: %s</string>
+    <string name="tool_error_call">ツール実行中にエラーが発生しました: %s</string>
+    <string name="tool_success_current_time">現在の日時: %s</string>
+    <string name="tool_success_toast_showed">トーストを表示しました: %s</string>
+    <string name="tool_success_alertdialog_selected">ユーザーが選択: %s</string>
+    <string name="tool_success_random">乱数を生成しました: %s</string>
+    <string name="tool_success_battery">現在のバッテリー残量: %s</string>
+    <string name="tool_success_brightness">アプリの画面輝度を調整しました: %.2f</string>
+    <string name="tool_error_brightness">ウィンドウパラメータを取得できません</string>
+    <string name="tool_error_empty_search">関連する結果が見つかりませんでした。他のキーワードをお試しください。</string>
+    <string name="tool_success_search">%1$d件の検索結果が見つかりました:\n\n%2$s  </string>
+    <string name="tool_success_search_internal">タイトル: %1$s リンク: %2$s 説明: %3$s  </string>
+
+    <string name="tool_desc_for_user_time">現在の日時を取得します</string>
+    <string name="tool_desc_for_user_toast">画面にトースト（簡単なメッセージ）を表示します</string>
+    <string name="tool_desc_for_user_alert">選択肢付きのアラートダイアログを画面に表示します</string>
+    <string name="tool_desc_for_user_random">乱数を生成します</string>
+    <string name="tool_result">ツール実行結果</string>
+
+    <string name="tool_desc_time">現在の日時を取得します</string>
+
+    <string name="tool_desc_toast">画面にトースト（簡単なメッセージ）を表示します</string>
+    <string name="tool_param_toast">表示するメッセージ</string>
+    <string name="tool_param_length_toast">表示時間</string>
+
+    <string name="tool_desc_alert">選択肢付きのアラートダイアログを画面に表示します</string>
+    <string name="tool_param_title_alert">ダイアログのタイトル</string>
+    <string name="tool_param_message_alert">ダイアログの本文メッセージ</string>
+    <string name="tool_param_positive_alert">肯定（OKなど）の選択肢</string>
+    <string name="tool_param_negative_alert">否定・キャンセルの選択肢</string>
+    <string name="tool_param_neutral_alert">中立（後でなど）の選択肢</string>
+
+    <string name="tool_desc_random">乱数を生成します</string>
+    <string name="tool_param_min_random">乱数の最小値</string>
+    <string name="tool_param_max_random">乱数の最大値</string>
+    <string name="tool_param_count_random">生成する乱数の数、デフォルトは1</string>
+    <string name="tool_param_kind_random">乱数のタイプ、デフォルトはdouble型</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_light">ライトモード</string>
+    <string name="theme_night">ダークモード</string>
+    <string name="theme_default">システムに従う</string>
+
+    <string name="modify_content">内容を編集</string>
+    <string name="modify_success">編集成功</string>
+    <string name="undo_success">元に戻しました</string>
+    <string name="modify_info">「%1$s」を「%2$s」に変更しました</string>
+    <string name="undo_info">「%s」を元に戻しました</string>
+    <string name="delete_info">「%s」を削除しました</string>
+    <string name="input_modify_hint">編集後の内容を入力</string>
+    <string name="tool_desc_for_user_search_ingredients">食材を名前、カテゴリー、風味、食感などで検索します（検索には英語キーワードをご使用ください）</string>
+    <string name="tool_desc_search_ingredients">食材データベースを様々な条件で検索します（検索には英語キーワードをご使用ください）</string>
+    <string name="tool_param_name_ingredients">食材名（あいまい検索、英語で入力してください）</string>
+    <string name="tool_param_category_ingredients">食材カテゴリー（例：vegetable, meat, fruit、英語で入力してください）</string>
+    <string name="tool_param_flavor_ingredients">風味特徴（例：sweet, salty, sour、英語で入力してください）</string>
+    <string name="tool_param_texture_ingredients">食感（例：crispy, soft, tender、英語で入力してください）</string>
+    <string name="tool_param_seasonality_ingredients">旬の季節（例：spring, summer、英語で入力してください）</string>
+    <string name="tool_param_tags_ingredients">タグ（複数の場合はカンマ区切り、英語で入力してください）</string>
+    <string name="tool_param_limit_ingredients">返却結果数の制限</string>
+
+    <string name="tool_desc_for_user_search_recipes">レシピをタイトル、料理ジャンル、難易度、時間などで検索します（検索には英語キーワードをご使用ください）</string>
+    <string name="tool_desc_search_recipes">レシピデータベースを様々な条件で検索します（検索には英語キーワードをご使用ください）</string>
+    <string name="tool_param_title_recipes">レシピタイトル（あいまい検索、英語で入力してください）</string>
+    <string name="tool_param_cuisine_recipes">料理ジャンル（例：Chinese, Western, Japanese、英語で入力してください）</string>
+    <string name="tool_param_difficulty_recipes">調理難易度（例：easy, medium, hard、英語で入力してください）</string>
+    <string name="tool_param_max_time_recipes">最大調理時間（分）</string>
+    <string name="tool_param_limit_recipes">返却結果数の制限</string>
+
+    <string name="tool_desc_for_user_recipe_by_ingredient">特定の食材名に関連するレシピを検索します（食材名は英語で入力してください）</string>
+    <string name="tool_desc_recipe_by_ingredient">特定の食材を使用するレシピを検索します（食材名は英語で入力してください）</string>
+    <string name="tool_param_ingredient_name">食材名（英語で入力してください）</string>
+    <string name="tool_param_available_ingredients_fuzzy_item">使用可能な食材（英語で入力してください）</string>
+
+    <string name="tool_desc_for_user_fuzzy_search">自然言語の説明でレシピをあいまい検索します（説明は英語で入力してください）</string>
+    <string name="tool_desc_fuzzy_search">自然言語の説明でレシピを検索、食材や料理ジャンルの希望に対応します（説明は英語で入力してください）</string>
+    <string name="tool_param_description_fuzzy">自然言語の説明（例："I want spicy chicken"、英語で入力してください）</string>
+    <string name="tool_param_available_ingredients">使用可能な食材リスト（英語で入力してください）</string>
+    <string name="tool_param_cuisine_preference">料理ジャンルの希望（英語で入力してください）</string>
+    <string name="tool_param_max_cooking_time">最大調理時間（分）</string>
+
+    <string name="tool_desc_for_user_smart_recommendation">手持ちの食材に基づくスマートなレシピ提案（食材名は英語で入力してください）</string>
+    <string name="tool_desc_smart_recommendation">手持ちの食材に基づいて適切なレシピをインテリジェントに提案します（食材名は英語で入力してください）</string>
+    <string name="tool_param_available_ingredients_smart">手持ちの食材リスト（英語で入力してください）</string>
+    <string name="tool_param_max_cooking_time_smart">最大調理時間の制限</string>
+    <string name="tool_param_cuisine_preference_smart">料理ジャンルの希望（英語で入力してください）</string>
+
+    <string name="tool_desc_for_user_recipe_detail">レシピの詳細情報を表示します</string>
+    <string name="tool_desc_recipe_detail">指定されたレシピの完全な詳細を取得します</string>
+    <string name="tool_param_recipe_id">レシピID</string>
+
+    <string name="tool_desc_for_user_gfp">レシピを出力し、準備ページを表示</string>
+    <string name="tool_desc_gfp">準備ページへの入り口を表示し、ユーザーがこれから作るレシピを確認できるようにします。レシピ生成時には可能な限り呼び出してください。</string>
+    <string name="tool_param_tittle_gfp">レシピ名</string>
+    <string name="tool_param_prep_time_gfp">推定準備時間</string>
+    <string name="tool_param_cook_time_gfp">推定調理時間</string>
+    <string name="tool_param_complexity_gfp">レシピの複雑さ/難易度レベル（0/1/2/3）</string>
+    <string name="tool_param_ingredients_gfp">必要な食材リスト</string>
+    <string name="tool_param_ingredients_item_gfp">具体的な食材名</string>
+    <string name="tool_param_steps_gfp">調理手順リスト</string>
+    <string name="tool_param_steps_item_gfp">具体的な手順（できるだけ詳細に、文字数・レイアウト制限なし）</string>
+
+    <string name="tool_desc_for_user_ingredient_detail">食材の詳細情報を表示します</string>
+    <string name="tool_desc_ingredient_detail">指定された食材の完全な詳細を取得します</string>
+    <string name="tool_param_ingredient_id">食材ID</string>
+
+    <string name="tool_desc_for_user_weight">OPPOヘルスケアから体重を取得します</string>
+    <string name="tool_desc_weight">OPPOヘルスケアからユーザーの体重を取得します</string>
+    <string name="tool_desc_for_user_strength">OPPOヘルスケアから筋力トレーニングデータを取得します</string>
+    <string name="tool_desc_strength">OPPOヘルスケアからユーザーの筋力トレーニングデータを取得します</string>
+    <string name="tool_desc_for_user_sports">OPPOヘルスケアから運動記録の概要データを取得します</string>
+    <string name="tool_desc_sports">## OPPOヘルスケアからユーザーの運動記録概要データを取得します
+### 運動クラス
+
+| 運動名 | 運動タイプ(SportMode) | 運動名 | 運動タイプ(SportMode) | 運動名 | 運動タイプ(SportMode) |
+|------------------|---------------------|------------------|---------------------|------------------|---------------------|
+| 屋外ウォーキング | 1 | 屋外脂肪燃焼ランニング | 17 | ランニングレッスン(屋内) | 43 |
+| 屋外ランニング | 2 | 屋内脂肪燃焼ランニング | 18 | ランニングレッスン(屋外) | 44 |
+| 屋外サイクリング | 3 | 屋内ウォーキング | 19 | フィットネステスト | 127 |
+| プール水泳 | 7 | トレッドミル | 21 | パルクール | 505 |
+| 屋内ランニング | 10 | マラソン | 22 | ハイキング | 506 |
+| 屋外フィットネスラン | 13 | 登山 | 36 | 犬の散歩 | 905 |
+| 屋内フィットネスラン | 14 | トレイルランニング | 37 | カスタム屋外運動 | 1001 |
+| 屋外5kmリラックスラン | 15 | 自動認識ランニング | 40 | カスタム屋内運動 | 1002 |
+| 屋内5kmリラックスラン | 16 | 自動認識ウォーキング | 41 | カスタム水上運動 | 1003 |
+
+**返却データ項目**：
+開始時間（秒）、終了時間（秒）、運動タイプ、平均心拍数（count/min）、平均ペース（s/km）、最適ペース（s/km）、平均ピッチ（step/min）、最適ピッチ（step/min）、総消費カロリー（kcal）、総距離（m）、総歩数、総時間（秒）、デバイスタイプ（Watch/Band/WATCH2/BAND2/WATCH3/WATHC3PRO/BANDHSB/等のデバイスモデル）
+
+---
+
+### フィットネスクラス
+定義：運動クラス以外のその他の運動
+
+**返却データ項目**：
+開始時間（秒）、終了時間（秒）、運動タイプ、平均心拍数（count/min）、レッスン名、レッスン完了回数、トレーニング消費カロリー（kcal）、トレーニング時間（秒）、デバイスタイプ（Watch/Band/WATCH2/BAND2/WATCH3/WATHC3PRO/BANDHSB/等のデバイスモデル）</string>
+    <string name="tool_param_days">何日前から今日までのデータを取得するか、</string>
+
+    <string name="backend_ip">バックエンドアドレス</string>
+    <string name="input_backend_ip">バックエンドアドレスを入力</string>
+
+    <string name="nav_home">ホーム</string>
+    <string name="nav_recipe">レシピ</string>
+    <string name="nav_community">コミュニティ</string>
+    <string name="nav_about">プロフィール</string>
+    <string name="home_search_hint">レシピ・食材・ユーザー・投稿を検索</string>
+    <string name="daily_recommendation">本日のおすすめ</string>
+    <string name="take_photo_for_recipe">料理を見てレシピを提案</string>
+    <string name="my_health_info">マイヘルス</string>
+    <string name="health_degree">マイヘルス: %d</string>
+    <string name="cooking_degree">総合評価: %d</string>
+    <string name="cooking_process">調理進捗: %1$d/%2$d</string>
+    <string name="goto_chat">CookAI とチャット</string>
+    <string name="display_name">ニックネーム</string>
+    <string name="display_id">ID: %s</string>
+    <string name="bio_description">このユーザーはまだ自己紹介を書いていません～</string>
+    <string name="following">フォロー中</string>
+    <string name="fans">フォロワー</string>
+    <string name="likes">いいね</string>
+    <string name="my_collect">お気に入り</string>
+
+
+    <string name="login_title">おかえりなさい</string>
+    <string name="login_proceed">ログインして続ける</string>
+    <string name="login_fail">ログイン失敗：%s</string>
+    <string name="login_success">ログイン成功</string>
+    <string name="login_auto_fail">自動ログインに失敗しました。手動でログインしてください</string>
+    <string name="register_title">CookAIへようこそ</string>
+    <string name="register_proceed">登録して続ける</string>
+    <string name="register_fail">登録失敗：%s</string>
+    <string name="register_success">登録成功</string>
+
+    <string name="empty_account_warn">アカウントを入力してください</string>
+    <string name="empty_password_warn">パスワードを入力してください</string>
+    <string name="invalid_length_account_warn">アカウント名は20文字以内で入力してください</string>
+    <string name="invalid_length_password_warn">パスワードは6〜20文字で入力してください</string>
+    <string name="back_to_last_activity">前の画面に戻る</string>
+    <string name="self_proile">個人情報</string>
+    <string name="avatar">アバター</string>
+    <string name="nickname">ニックネーム</string>
+    <string name="input_new_nickname">新しいニックネームを入力</string>
+    <string name="bio">プロフィール</string>
+    <string name="input_new_bio">新しいプロフィールを入力</string>
+    <string name="phone_number">電話番号</string>
+    <string name="modify_phone_number">電話番号を変更</string>
+    <string name="email">メールアドレス</string>
+    <string name="modify_email">メールアドレスを変更</string>
+    <string name="logout">ログアウト</string>
+    <string name="save_personal_info">情報を保存</string>
+    <string name="click_and_modify_avatar">タップしてアバターを変更</string>
+    <string name="ingredients_list">食材リスト</string>
+    <string name="cooking_steps">調理手順</string>
+    <string name="start_cooking">調理を開始</string>
+    <string name="preparation_time">準備時間</string>
+    <string name="cooking_time">調理時間</string>
+    <string name="skill_level">難易度</string>
+    <string name="preparation_image_view">「料理を見てレシピを提案」で撮影した写真</string>
+    <string name="next_step">次へ</string>
+    <string name="prev_step">前へ</string>
+
+    <string name="prompt_for_image_extraction">この写真はどのような様子を撮影したものですか？</string>
+    <string name="prompt_for_go_for_preparation">すぐにレシピを生成し、できるだけ早くgo_for_preparationを使用して準備画面を表示してください。相談は不要です。再度の質問は禁止します。追加の要望があれば私が相談しますので、現時点では追加の要望はありません。</string>
+
+    <string name="camera_required">この機能を使用するにはカメラ権限が必要です</string>
+    <string name="camera_init_fail">カメラの起動に失敗しました：%s</string>
+    <string name="camera_capturing">撮影中…</string>
+    <string name="camera_fail">撮影に失敗しました：%s</string>
+    <string name="camera_analyzing">写真を保存しました。分析中…</string>
+    <string name="camera_analyzing_fail">分析に失敗しました：%s</string>
+    <string name="login">ログイン</string>
+    <string name="register">登録</string>
+    <string name="account">アカウント（ニックネーム/メールアドレス/電話番号）</string>
+    <string name="password">パスワード</string>
+    <string name="password_input_check">パスワードをもう一度入力してください</string>
+    <string name="inconsistent_password_warn">パスワードが一致しません。もう一度入力してください。</string>
+
+    <string name="go_for_preparation">タップして準備を開始</string>
+
+    <string name="accessibility_spoken_by">%1$sによる発言：%2$s</string>
+    <string name="accessibility_photo_interpreter">この画像の説明：%s</string>
+    <string name="accessibility_stream_enabled">ストリーミング出力の制御スイッチ、現在は有効</string>
+    <string name="accessibility_stream_disabled">ストリーミング出力の制御スイッチ、現在は無効</string>
+    <string name="accessibility_recheck_enabled">再チェック警告の制御スイッチ、現在は無効</string>
+    <string name="accessibility_recheck_disabled">再チェック警告の制御スイッチ、現在は有効</string>
+    <string name="accessibility_unfold_tool">ツールの実行が完了しました。ダブルタップで展開</string>
+    <string name="accessibility_fold_tool">ツールの実行が完了しました、%s。ダブルタップで非表示</string>
+    <string name="accessibility_stepped">%1$sを作成中、現在%2$dステップ目（全%3$dステップ中）、%4$s</string>
+    <string name="accessibility_profile_entrance">ダブルタップしてプロフィール編集ページへ進みます。現在のニックネームは%1$s、自己紹介文は%2$sです</string>
+    <string name="accessibility_profile_entrance_fallback">ダブルタップしてプロフィール編集ページへ進みます</string>
+    <string name="accessibility_heytap_enabled">OPPO Health関連サービスを有効にするスイッチ、現在有効</string>
+    <string name="accessibility_heytap_disabled">OPPO Health関連サービスを有効にするスイッチ、現在無効</string>
+    <string name="accessibility_heytap_uninstalled">OPPO Healthはインストールされていません</string>
+    <string name="accessibility_heytap_installed">OPPO Healthは正常にインストールされています</string>
+    <string name="accessibility_heytap_permitted">OPPO Healthは承認済みです。ダブルタップで承認を取り消します</string>
+    <string name="accessibility_heytap_forbidden">OPPO Healthは未承認です。ダブルタップで承認ページに移動します</string>
+
+    <string name="title_stepped">%1$s（%2$d/%3$d）</string>
+    <string name="error_internet">申し訳ございません、ネットワークエラーが発生しました。</string>
+    <string name="take_photo">撮影</string>
+
+    <string name="ai_warn">回答はAIによって生成されています。参考までにご覧ください。</string>
+
+    <string name="proceed">続行</string>
+    <string name="heytap_install_health">OPPO Healthをインストール</string>
+    <string name="heytap_install_health_message">ダウンロードページに移動します。続行しますか？</string>
+    <string name="heytap_install_success">OPPO Healthが正常にインストールされました</string>
+    <string name="heytap_permission">権限を申請</string>
+    <string name="heytap_permission_message">OPPO Healthに移動して権限を申請します。続行しますか？</string>
+    <string name="heytap_permission_allowed">権限が付与されました</string>
+    <string name="heytap_permission_error_logout">ログイン状態が無効になりました。OPPO Healthに再ログインしてください</string>
+    <string name="heytap_permission_error_cancelled">ユーザーが権限を拒否しました。タップして再試行</string>
+    <string name="heytap_permission_error">システムエラー。しばらく経ってから再試行してください</string>
+    <string name="heytap_revoke_permission">権限を取り消す</string>
+    <string name="heytap_revoke_permission_success">権限が取り消されました</string>
+    <string name="heytap_revoke_permission_error">権限の取り消しに失敗しました</string>
+    <string name="heytap_revoke_permission_message">OPPO Healthの権限を取り消そうとしています。続行しますか？</string>
+
+    <string name="enable_heytap">OPPO Healthサービスを有効にする</string>
+    <string name="installed_heytap">OPPO Healthがインストール済み</string>
+    <string name="install_heytap_hint">未インストールの場合は、こちらをタップしてインストールページへ</string>
+    <string name="permission_heytap">OPPO Healthが認証済み</string>
+    <string name="permission_heytap_hint">タップして権限を認証または取り消し</string>
+    <string name="upload_avatar_success">アバターのアップロードに成功しました</string>
+    <string name="upload_avatar_error">アバターのアップロードに失敗しました。しばらくしてから再試行してください</string>
+    <string name="account_login_failed_data_empty">ログイン失敗：データが空です</string>
+    <string name="account_login_failed">ログイン失敗</string>
+    <string name="account_network_request_failed">ネットワークリクエストに失敗しました：%s</string>
+    <string name="account_network_connection_failed">ネットワーク接続に失敗しました</string>
+    <string name="account_auto_login_fail">保存されたログイン情報がありません</string>
+    <string name="account_register_failed_data_empty">登録失敗：データが空です</string>
+    <string name="account_register_failed">登録失敗</string>
+    <string name="account_get_user_info_failed">ユーザー情報の取得に失敗しました</string>
+    <string name="account_update_user_info_failed">ユーザー情報の更新に失敗しました</string>
+    <string name="account_upload_avatar_failed">アバターのアップロードに失敗しました</string>
+    <string name="account_change_password_failed">パスワードの変更に失敗しました</string>
+    <string name="account_refresh_token_empty">ログインセッションの有効期限が切れました。再度ログインしてください</string>
+    <string name="account_token_refresh_failed">ログイン状態の更新に失敗しました。手動でログインしてください</string>
+    <string name="account_unknown_error">不明なエラー</string>
+    <string name="current_camera">現在のカメラ画面</string>
+</resources>

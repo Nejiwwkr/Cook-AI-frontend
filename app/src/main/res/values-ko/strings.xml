@@ -1,0 +1,331 @@
+<resources>
+    <string name="app_name">테이스티타임 어시스턴트</string>
+    <string name="default_assist_name">테이스티타임 어시스턴트</string>
+    <string name="settings">설정</string>
+    <string name="user_name">사용자 이름</string>
+    <string name="user_name_hint">닉네임 입력</string>
+    <string name="save_setting">설정 저장</string>
+    <string name="main_input_hint">메시지 입력…</string>
+    <string name="main_send">전송</string>
+    <string name="language">언어</string>
+    <string name="default_user_name">사용자</string>
+    <string name="main_sending">전송 중</string>
+    <string name="api_key_required">API 키 필요</string>
+    <string name="api_key">API 키</string>
+    <string name="api_key_hint">DeepSeek API 키 입력</string>
+    <string name="enable_stream">스트리밍 출력 활성화</string>
+    <string name="stream_delay">스트리밍 출력 애니메이션 지연</string>
+    <string name="stream_delay_hint">스트리밍 출력은 낮은 지연 시간을 가지며, 애니메이션 지연은 읽기 편의성을 높일 수 있습니다.</string>
+    <plurals name="select_delete">
+        <item quantity="other">선택됨: %d개 항목</item>
+    </plurals>
+    <plurals name="dialog_count">
+        <item quantity="other">%d개 메시지</item>
+    </plurals>
+    <string name="input_title">대화 제목 입력</string>
+    <string name="delete">삭제</string>
+    <string name="cancel">취소</string>
+    <string name="history">기록</string>
+    <string name="save_dialog">대화 저장</string>
+    <string name="new_dialog">새 대화</string>
+    <string name="more_settings">추가 설정</string>
+    <string name="clear_dialog">현재 대화 지우기</string>
+    <string name="copy">복사</string>
+    <string name="edit">편집</string>
+    <string name="save_success">대화 저장됨</string>
+    <string name="save_fail">저장 실패: %s</string>
+    <string name="save">저장</string>
+    <string name="save_and_new">저장 후 새로 만들기</string>
+    <string name="non_save_and_new">저장 없이 새로 만들기</string>
+    <string name="new_success">새 대화 생성됨</string>
+    <string name="save_and_new_success">저장 후 새 대화 생성됨</string>
+    <string name="unsaved_check">현재 대화가 저장되지 않았습니다. 먼저 저장하시겠습니까?</string>
+    <string name="unnamed_dialog">이름 없는 대화</string>
+    <string name="select_to_delete_first">삭제할 대화를 먼저 선택하세요</string>
+    <string name="delete_dialog">대화 삭제</string>
+    <string name="delete_success">선택한 대화가 삭제됨</string>
+    <string name="select_delete_check">선택한 %d개 대화를 삭제하시겠습니까?</string>
+    <string name="non_save">저장 안 함</string>
+    <string name="load_fail">%s 불러오기 실패</string>
+    <string name="disable_alert">확인 경고 비활성화</string>
+
+    <string name="tool_unknown_call">알 수 없는 도구 호출: %s</string>
+    <string name="tool_error_call">도구 실행 오류: %s</string>
+    <string name="tool_success_current_time">현재 시간: %s</string>
+    <string name="tool_success_toast_showed">토스트 표시됨: %s</string>
+    <string name="tool_success_alertdialog_selected">사용자 선택: %s</string>
+    <string name="tool_success_random">생성된 난수: %s</string>
+    <string name="tool_success_battery">현재 휴대폰 배터리: %s</string>
+    <string name="tool_success_brightness">앱 밝기가 %.2f로 조정됨</string>
+    <string name="tool_error_brightness">창 매개변수를 가져올 수 없음</string>
+    <string name="tool_error_empty_search">관련 결과를 찾을 수 없습니다. 다른 키워드로 시도해 주세요.</string>
+    <string name="tool_success_search">%1$d개 검색 결과를 찾았습니다:\n\n%2$s</string>
+    <string name="tool_success_search_internal">제목: %1$s 링크: %2$s 설명: %3$s</string>
+    <string name="tool_desc_for_user_time">현재 날짜와 시간 가져오기</string>
+    <string name="tool_desc_for_user_toast">화면에 토스트 메시지 표시</string>
+    <string name="tool_desc_for_user_alert">화면에 옵션이 있는 알림 대화 상자 표시</string>
+    <string name="tool_desc_for_user_random">난수 생성</string>
+    <string name="tool_result">도구 호출 결과</string>
+
+    <string name="tool_desc_time">현재 날짜와 시간 가져오기</string>
+
+    <string name="tool_desc_toast">화면에 토스트 메시지 표시</string>
+    <string name="tool_param_toast">표시할 메시지</string>
+    <string name="tool_param_length_toast">표시 지속 시간</string>
+
+    <string name="tool_desc_alert">화면에 옵션이 있는 알림 대화 상자 표시</string>
+    <string name="tool_param_title_alert">알림 대화 상자 제목</string>
+    <string name="tool_param_message_alert">알림 대화 상자 메시지</string>
+    <string name="tool_param_positive_alert">긍정/확인 버튼 텍스트</string>
+    <string name="tool_param_negative_alert">부정/취소 버튼 텍스트</string>
+    <string name="tool_param_neutral_alert">중립 버튼 텍스트</string>
+
+    <string name="tool_desc_random">난수 생성</string>
+    <string name="tool_param_min_random">난수의 최소값</string>
+    <string name="tool_param_max_random">난수의 최대값</string>
+    <string name="tool_param_count_random">난수 값 개수, 기본값은 1</string>
+    <string name="tool_param_kind_random">난수 유형, 기본값은 double</string>
+
+    <string name="theme">테마</string>
+    <string name="theme_light">라이트 모드</string>
+    <string name="theme_night">다크 모드</string>
+    <string name="theme_default">시스템 설정 따름</string>
+
+    <string name="modify_content">내용 수정</string>
+    <string name="modify_success">수정 성공</string>
+    <string name="undo_success">실행 취소 성공</string>
+    <string name="modify_info">"%1$s"을(를) "%2$s"(으)로 변경함</string>
+    <string name="undo_info">"%s" 실행 취소함</string>
+    <string name="delete_info">"%s" 삭제함</string>
+    <string name="input_modify_hint">수정할 내용 입력</string>
+
+    <string name="tool_desc_for_user_search_ingredients">이름, 카테고리, 맛, 질감 등으로 재료 검색 (검색 시 영어 키워드 사용 권장)</string>
+    <string name="tool_desc_search_ingredients">다양한 필터로 재료 데이터베이스 검색 (검색 시 영어 키워드 사용 권장)</string>
+    <string name="tool_param_name_ingredients">재료 이름 (유사 일치, 영어 사용 권장)</string>
+    <string name="tool_param_category_ingredients">재료 카테고리 (예: vegetable, meat, fruit, 영어 사용 권장)</string>
+    <string name="tool_param_flavor_ingredients">맛 프로필 (예: sweet, salty, sour, 영어 사용 권장)</string>
+    <string name="tool_param_texture_ingredients">질감 (예: crispy, soft, tender, 영어 사용 권장)</string>
+    <string name="tool_param_seasonality_ingredients">계절성 (예: spring, summer, 영어 사용 권장)</string>
+    <string name="tool_param_tags_ingredients">태그 (쉼표로 구분, 영어 사용 권장)</string>
+    <string name="tool_param_limit_ingredients">반환되는 결과 수 제한</string>
+
+    <string name="tool_desc_for_user_search_recipes">제목, 요리 종류, 난이도, 시간 등으로 레시피 검색 (검색 시 영어 키워드 사용 권장)</string>
+    <string name="tool_desc_search_recipes">다양한 필터로 레시피 데이터베이스 검색 (검색 시 영어 키워드 사용 권장)</string>
+    <string name="tool_param_title_recipes">레시피 제목 (유사 일치, 영어 사용 권장)</string>
+    <string name="tool_param_cuisine_recipes">요리 종류 (예: Chinese, Western, Japanese, 영어 사용 권장)</string>
+    <string name="tool_param_difficulty_recipes">조리 난이도 (예: easy, medium, hard, 영어 사용 권장)</string>
+    <string name="tool_param_max_time_recipes">최대 조리 시간 (분)</string>
+    <string name="tool_param_limit_recipes">반환되는 결과 수 제한</string>
+
+    <string name="tool_desc_for_user_recipe_by_ingredient">특정 재료 이름과 관련된 레시피 찾기 (재료 이름은 영어 사용 권장)</string>
+    <string name="tool_desc_recipe_by_ingredient">특정 재료를 사용하는 레시피 찾기 (재료 이름은 영어 사용 권장)</string>
+    <string name="tool_param_ingredient_name">재료 이름 (영어 사용 권장)</string>
+    <string name="tool_param_available_ingredients_fuzzy_item">사용 가능한 재료 항목 (영어 사용 권장)</string>
+
+    <string name="tool_desc_for_user_fuzzy_search">자연어 설명을 사용한 레시피 유사 검색 (영어로 설명 권장)</string>
+    <string name="tool_desc_fuzzy_search">자연어 설명을 사용한 레시피 검색, 재료 및 요리 선호도 지원 (영어로 설명 권장)</string>
+    <string name="tool_param_description_fuzzy">자연어 설명 (예: "I want spicy chicken", 영어 사용 권장)</string>
+    <string name="tool_param_available_ingredients">사용 가능한 재료 목록 (영어 사용 권장)</string>
+    <string name="tool_param_cuisine_preference">요리 선호도 (영어 사용 권장)</string>
+    <string name="tool_param_max_cooking_time">최대 조리 시간 (분)</string>
+
+    <string name="tool_desc_for_user_smart_recommendation">사용 가능한 재료 기반 스마트 레시피 추천 (재료 이름은 영어 사용 권장)</string>
+    <string name="tool_desc_smart_recommendation">사용 가능한 재료를 기반으로 적합한 레시피를 지능적으로 추천 (재료 이름은 영어 사용 권장)</string>
+    <string name="tool_param_available_ingredients_smart">사용 가능한 재료 목록 (영어 사용 권장)</string>
+    <string name="tool_param_max_cooking_time_smart">최대 조리 시간 제한</string>
+    <string name="tool_param_cuisine_preference_smart">요리 선호도 (영어 사용 권장)</string>
+
+    <string name="tool_desc_for_user_recipe_detail">레시피 상세 정보 보기</string>
+    <string name="tool_desc_recipe_detail">지정된 레시피의 완전한 세부 정보 가져오기</string>
+    <string name="tool_param_recipe_id">레시피 ID</string>
+
+    <string name="tool_desc_for_user_gfp">레시피 출력 및 준비 페이지 표시</string>
+    <string name="tool_desc_gfp">준비 페이지 진입점을 표시하여 사용자가 만들 레시피를 확인할 수 있도록 합니다. 레시피 생성 시 항상 호출하세요.</string>
+    <string name="tool_param_tittle_gfp">레시피 이름</string>
+    <string name="tool_param_prep_time_gfp">예상 준비 시간</string>
+    <string name="tool_param_cook_time_gfp">예상 조리 시간</string>
+    <string name="tool_param_complexity_gfp">레시피 복잡도/난이도 레벨, 0/1/2/3</string>
+    <string name="tool_param_ingredients_gfp">필요한 재료 목록</string>
+    <string name="tool_param_ingredients_item_gfp">구체적인 재료 이름</string>
+    <string name="tool_param_steps_gfp">조리 단계 목록</string>
+    <string name="tool_param_steps_item_gfp">구체적인 단계, 가능한 상세하게, 단어 수나 형식 제한 없음</string>
+
+    <string name="tool_desc_for_user_ingredient_detail">재료 상세 정보 보기</string>
+    <string name="tool_desc_ingredient_detail">지정된 재료의 완전한 세부 정보 가져오기</string>
+    <string name="tool_param_ingredient_id">재료 ID</string>
+
+    <string name="tool_desc_for_user_weight">OPPO Health를 통해 체중 정보를 가져옵니다</string>
+    <string name="tool_desc_weight">OPPO Health를 통해 사용자의 체중을 가져옵니다</string>
+    <string name="tool_desc_for_user_strength">OPPO Health를 통해 근력 운동 데이터를 가져옵니다</string>
+    <string name="tool_desc_strength">OPPO Health를 통해 사용자의 근력 운동 데이터를 가져옵니다</string>
+    <string name="tool_desc_for_user_sports">OPPO Health를 통해 운동 기록 요약 데이터를 가져옵니다</string>
+    <string name="tool_desc_sports">## OPPO Health를 통해 사용자의 운동 기록 요약 데이터를 가져옵니다
+### 운동 종류
+
+| 운동 이름 | 운동 유형(SportMode) | 운동 이름 | 운동 유형(SportMode) | 운동 이름 | 운동 유형(SportMode) |
+|------------------|---------------------|------------------|---------------------|------------------|---------------------|
+| 실외 걷기 | 1 | 실외 다이어트 러닝 | 17 | 러닝 코스(실내) | 43 |
+| 실외 러닝 | 2 | 실내 다이어트 러닝 | 18 | 러닝 코스(실외) | 44 |
+| 실외 사이클링 | 3 | 실내 걷기 | 19 | 체력 테스트 | 127 |
+| 수영장 수영 | 7 | 러닝머신 | 21 | 파쿠르 | 505 |
+| 실내 러닝 | 10 | 마라톤 | 22 | 트레킹 | 506 |
+| 실외 체력 러닝 | 13 | 등산 | 36 | 산책(반려견) | 905 |
+| 실내 체력 러닝 | 14 | 트레일 러닝 | 37 | 맞춤형 실외 운동 | 1001 |
+| 실외 5km 가벼운 러닝 | 15 | 자동 인식 러닝 | 40 | 맞춤형 실내 운동 | 1002 |
+| 실내 5km 가벼운 러닝 | 16 | 자동 인식 걷기 | 41 | 맞춤형 수상 운동 | 1003 |
+
+**반환 데이터 필드**:
+시작 시간(초), 종료 시간(초), 운동 유형, 평균 심박수(count/min), 평균 페이스(s/km), 최고 페이스(s/km), 평균 보폭(step/min), 최고 보폭(step/min), 총 소모 칼로리(kcal), 총 거리(m), 총 걸음 수, 총 시간(초), 장치 유형(Watch/Band/WATCH2/BAND2/WATCH3/WATHC3PRO/BANDHSB/등 장치 모델)
+
+---
+
+### 피트니스 종류
+정의: 운동 종류를 제외한 기타 운동
+
+**반환 데이터 필드**:
+시작 시간(초), 종료 시간(초), 운동 유형, 평균 심박수(count/min), 코스 이름, 코스 완료 횟수, 운동 소모 칼로리(kcal), 운동 시간(초), 장치 유형(Watch/Band/WATCH2/BAND2/WATCH3/WATHC3PRO/BANDHSB/등 장치 모델)
+</string>
+    <string name="tool_param_days">현재로부터 며칠 전까지의 데이터를 가져옵니다,</string>
+
+    <string name="backend_ip">백엔드 주소</string>
+    <string name="input_backend_ip">백엔드 주소 입력</string>
+
+    <string name="nav_home">홈</string>
+    <string name="nav_recipe">레시피</string>
+    <string name="nav_community">커뮤니티</string>
+    <string name="nav_about">프로필</string>
+    <string name="home_search_hint">레시피, 재료, 사람, 게시글 검색</string>
+    <string name="daily_recommendation">오늘의 추천</string>
+    <string name="take_photo_for_recipe">요리 사진 촬영</string>
+    <string name="my_health_info">내 건강</string>
+    <string name="health_degree">내 건강: %d</string>
+    <string name="cooking_degree">종합 평점: %d</string>
+    <string name="cooking_process">요리 진행률: %1$d/%2$d</string>
+    <string name="goto_chat">CookAI와 채팅</string>
+    <string name="display_name">닉네임</string>
+    <string name="display_id">ID: %s</string>
+    <string name="bio_description">이 사용자는 아직 소개를 작성하지 않았습니다~</string>
+    <string name="following">팔로잉</string>
+    <string name="fans">팔로워</string>
+    <string name="likes">좋아요</string>
+    <string name="my_collect">내 즐겨찾기</string>
+
+
+    <string name="login_title">돌아오신 것을 환영합니다</string>
+    <string name="login_proceed">계속하려면 로그인하세요</string>
+    <string name="login_fail">로그인 실패: %s</string>
+    <string name="login_success">로그인 성공</string>
+    <string name="login_auto_fail">자동 로그인 실패, 수동으로 로그인해 주세요</string>
+    <string name="register_title">CookAI에 오신 것을 환영합니다</string>
+    <string name="register_proceed">계속하려면 회원가입하세요</string>
+    <string name="register_fail">회원가입 실패: %s</string>
+    <string name="register_success">회원가입 성공</string>
+
+    <string name="empty_account_warn">계정을 입력해 주세요</string>
+    <string name="empty_password_warn">비밀번호를 입력해 주세요</string>
+    <string name="invalid_length_account_warn">계정 이름은 20자를 초과할 수 없습니다</string>
+    <string name="invalid_length_password_warn">비밀번호는 6자 이상 20자 이하여야 합니다</string>
+    <string name="back_to_last_activity">이전으로 돌아가기</string>
+    <string name="self_proile">개인정보</string>
+    <string name="avatar">프로필 이미지</string>
+    <string name="nickname">닉네임</string>
+    <string name="input_new_nickname">새 닉네임 입력</string>
+    <string name="bio">개인 서명</string>
+    <string name="input_new_bio">새 개인 서명 입력</string>
+    <string name="phone_number">휴대폰 번호</string>
+    <string name="modify_phone_number">휴대폰 번호 수정</string>
+    <string name="email">이메일</string>
+    <string name="modify_email">이메일 주소 수정</string>
+    <string name="logout">로그아웃</string>
+    <string name="save_personal_info">정보 저장</string>
+    <string name="click_and_modify_avatar">클릭하여 프로필 이미지 변경</string>
+    <string name="ingredients_list">재료 목록</string>
+    <string name="cooking_steps">조리 단계</string>
+    <string name="start_cooking">요리 시작</string>
+    <string name="preparation_time">준비 시간</string>
+    <string name="cooking_time">조리 시간</string>
+    <string name="skill_level">요리 난이도</string>
+    <string name="preparation_image_view">요리 사진 촬영으로 찍은 사진</string>
+    <string name="next_step">다음 단계</string>
+    <string name="prev_step">이전 단계</string>
+
+    <string name="prompt_for_image_extraction">사진에 무엇이 찍혀 있나요?</string>
+    <string name="prompt_for_go_for_preparation">지금 바로 레시피를 생성해 주세요. 가능한 빨리 go_for_preparation을 사용하여 준비 화면을 표시해 주세요. 상의하지 말고, 다시 요청하지 마세요. 추가 요구사항이 있으면 제가 상의하겠습니다. 현재는 추가 요구사항이 없습니다</string>
+
+    <string name="camera_required">이 기능을 사용하려면 카메라 권한이 필요합니다</string>
+    <string name="camera_init_fail">카메라 시작 실패: %s</string>
+    <string name="camera_capturing">사진 촬영 중…</string>
+    <string name="camera_fail">사진 촬영 실패: %s</string>
+    <string name="camera_analyzing">사진이 저장되었습니다. 분석 중…</string>
+    <string name="camera_analyzing_fail">분석 실패: %s</string>
+    <string name="login">로그인</string>
+    <string name="register">회원가입</string>
+    <string name="account">계정 (닉네임/이메일/휴대폰 번호)</string>
+    <string name="password">비밀번호</string>
+    <string name="password_input_check">비밀번호를 다시 입력해 주세요</string>
+    <string name="inconsistent_password_warn">비밀번호가 일치하지 않습니다. 다시 입력해 주세요</string>
+
+    <string name="go_for_preparation">클릭하여 준비 시작</string>
+
+    <string name="accessibility_spoken_by">%1$s 님: %2$s</string>
+    <string name="accessibility_photo_interpreter">이 이미지에 대한 설명: %s</string>
+    <string name="accessibility_stream_enabled">스트리밍 출력 제어 스위치, 현재 상태: 켜짐</string>
+    <string name="accessibility_stream_disabled">스트리밍 출력 제어 스위치, 현재 상태: 꺼짐</string>
+    <string name="accessibility_recheck_enabled">재확인 경고 제어 스위치, 현재 상태: 비활성화됨</string>
+    <string name="accessibility_recheck_disabled">재확인 경고 제어 스위치, 현재 상태: 활성화됨</string>
+    <string name="accessibility_unfold_tool">도구 실행 완료, 두 번 탭하여 펼치기</string>
+    <string name="accessibility_fold_tool">도구 실행 완료, %s, 두 번 탭하여 숨기기</string>
+    <string name="accessibility_stepped">%1$s 제작 중, 현재 %2$d단계, 총 %3$d단계 중, %4$s</string>
+    <string name="accessibility_profile_entrance">두 번 탭하여 개인정보 편집 페이지로 이동합니다. 현재 닉네임은 %1$s, 개인 서명은 %2$s입니다</string>
+    <string name="accessibility_profile_entrance_fallback">두 번 탭하여 개인정보 편집 페이지로 이동합니다</string>
+    <string name="accessibility_heytap_enabled">OPPO Health 관련 서비스를 활성화하는 스위치, 현재 활성화됨</string>
+    <string name="accessibility_heytap_disabled">OPPO Health 관련 서비스를 활성화하는 스위치, 현재 비활성화됨</string>
+    <string name="accessibility_heytap_uninstalled">OPPO Health가 설치되지 않았습니다</string>
+    <string name="accessibility_heytap_installed">OPPO Health가 성공적으로 설치되었습니다</string>
+    <string name="accessibility_heytap_permitted">OPPO Health가 승인되었습니다. 두 번 탭하여 승인을 취소하세요</string>
+    <string name="accessibility_heytap_forbidden">OPPO Health가 승인되지 않았습니다. 두 번 탭하여 승인 페이지로 이동하세요</string>
+
+    <string name="title_stepped">%1$s(%2$d/%3$d)</string>
+    <string name="error_internet">죄송합니다. 네트워크 오류가 발생했습니다.</string>
+    <string name="take_photo">촬영</string>
+
+    <string name="ai_warn">답변은 AI에 의해 생성되었으며 참고용으로만 제공됩니다.</string>
+
+    <string name="proceed">계속</string>
+    <string name="heytap_install_health">OPPO Health 설치</string>
+    <string name="heytap_install_health_message">다운로드 페이지로 이동합니다. 계속하시겠습니까?</string>
+    <string name="heytap_install_success">OPPO Health가 성공적으로 설치되었습니다</string>
+    <string name="heytap_permission">권한 요청</string>
+    <string name="heytap_permission_message">OPPO Health로 이동하여 권한을 요청합니다. 계속하시겠습니까?</string>
+    <string name="heytap_permission_allowed">권한이 부여됨</string>
+    <string name="heytap_permission_error_logout">로그인 상태가 만료되었습니다. OPPO Health에 다시 로그인하세요</string>
+    <string name="heytap_permission_error_cancelled">사용자가 권한을 거부했습니다. 탭하여 재시도</string>
+    <string name="heytap_permission_error">시스템 오류입니다. 나중에 다시 시도해주세요</string>
+    <string name="heytap_revoke_permission">권한 철회</string>
+    <string name="heytap_revoke_permission_success">권한이 철회되었습니다</string>
+    <string name="heytap_revoke_permission_error">권한 철회 실패</string>
+    <string name="heytap_revoke_permission_message">OPPO Health 권한을 철회하려고 합니다. 계속하시겠습니까?</string>
+
+    <string name="enable_heytap">OPPO Health 서비스 활성화</string>
+    <string name="installed_heytap">OPPO Health 설치됨</string>
+    <string name="install_heytap_hint">설치되지 않은 경우 여기를 탭하여 설치 페이지로 이동</string>
+    <string name="permission_heytap">OPPO Health 권한 부여됨</string>
+    <string name="permission_heytap_hint">탭하여 권한 부여 또는 철회</string>
+    <string name="upload_avatar_success">아바타 업로드 성공</string>
+    <string name="upload_avatar_error">아바타 업로드 실패, 잠시 후 다시 시도하세요</string>
+    <string name="account_login_failed_data_empty">로그인 실패: 데이터가 비어 있음</string>
+    <string name="account_login_failed">로그인 실패</string>
+    <string name="account_network_request_failed">네트워크 요청 실패: %s</string>
+    <string name="account_network_connection_failed">네트워크 연결 실패</string>
+    <string name="account_auto_login_fail">저장된 로그인 정보 없음</string>
+    <string name="account_register_failed_data_empty">회원가입 실패: 데이터가 비어 있음</string>
+    <string name="account_register_failed">회원가입 실패</string>
+    <string name="account_get_user_info_failed">사용자 정보 가져오기 실패</string>
+    <string name="account_update_user_info_failed">사용자 정보 업데이트 실패</string>
+    <string name="account_upload_avatar_failed">아바타 업로드 실패</string>
+    <string name="account_change_password_failed">비밀번호 변경 실패</string>
+    <string name="account_refresh_token_empty">로그인이 만료되었습니다. 다시 로그인해 주세요</string>
+    <string name="account_token_refresh_failed">로그인 상태 갱신 실패, 수동으로 로그인해 보세요</string>
+    <string name="account_unknown_error">알 수 없는 오류</string>
+    <string name="current_camera">현재 카메라 화면</string>
+</resources>

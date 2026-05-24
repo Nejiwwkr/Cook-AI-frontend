@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:importantForAccessibility="yes"
+    android:focusable="true"
+    android:id="@+id/photoMessageContainer">
+
+
+    <ImageView
+        android:id="@+id/imageViewInChat"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"
+        android:background="#F0F0F0"
+        android:layout_marginTop="16dp"
+        android:importantForAccessibility="no"
+        android:focusable="false"/>
+</LinearLayout>
